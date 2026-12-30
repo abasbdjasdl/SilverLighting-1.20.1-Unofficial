@@ -1,0 +1,35 @@
+{
+  "name": "双刀剑技",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:slashblade_bamboo",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "旧谱画下了两把刀交替出手时的姿态。重锋中是否有双刀连段由持刀的连招表决定。$(br2)要同时携带两把有增幅的刀，可潜行并按增幅键切换副手那一把。",
+      "title": "旧谱 · 双刀"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_3_3_0.png",
+        "silverlighting:textures/diary/technique_3_3_1.png",
+        "silverlighting:textures/diary/technique_3_3_2.png",
+        "silverlighting:textures/diary/technique_3_3_3.png",
+        "silverlighting:textures/diary/technique_3_3_4.png",
+        "silverlighting:textures/diary/technique_3_3_5.png",
+        "silverlighting:textures/diary/technique_3_3_6.png",
+        "silverlighting:textures/diary/technique_3_3_7.png"
+      ],
+      "text": "势连斩与戮尽斩。旧谱的连续出刀姿态。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_3_5_0.png",
+        "silverlighting:textures/diary/technique_3_5_1.png"
+      ],
+      "text": "破杀斩。旧谱的交叉斩击。"
+    }
+  ]
+}

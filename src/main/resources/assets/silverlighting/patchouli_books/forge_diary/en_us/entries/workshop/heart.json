@@ -1,0 +1,33 @@
+{
+  "name": "Eight arts, one heart",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:forgerheart",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:forgerheart",
+      "text": "Surround a Nether Star with eight spheres carrying eight different Slash Arts. Blank, unknown or duplicate arts do not count."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place a blade with an art on a stand. Strike it with a Proud Soul Ingot bearing an enchantment already at maximum level on the blade. You can mix arts from different blade families.",
+      "title": "Filling the spheres"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Put the heart on the right of an anvil. One level repairs a blade, removes curses and grants 100 kills, 8,000 souls and 5 refines.",
+      "item": "silverlighting:forgerheart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Put a Spellblight crystal on the left of an anvil and a Heart on the right. Spend one level to forge an Inverse Proud Soul.",
+      "item": "silverlighting:anticrystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Strike a displayed blade with an Inverse Proud Soul. Pay the kills, souls and refines listed on it to extract special effects. The blade becomes sealed and fragile. Restore it with a Bamboo Shard before its durability runs out.",
+      "title": "A costly extraction"
+    }
+  ]
+}

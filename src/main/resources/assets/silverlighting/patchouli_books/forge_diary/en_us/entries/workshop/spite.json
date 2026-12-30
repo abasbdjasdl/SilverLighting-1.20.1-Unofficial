@@ -1,0 +1,28 @@
+{
+  "name": "Spite",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath_spite\",ModelName:\"silverlighting:model/minecraft/spite.obj\",TextureName:\"silverlighting:model/minecraft/spite.png\",maxDamage:70,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:destroy\"}}",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_stone",
+      "text": "Stone · 3,000 souls. Power ingot."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_spite",
+      "text": "10,000 souls. Shatter sphere."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A fan-shaped wave pushes enemies and breaks softer blocks. It costs 0.2% of stored souls, at least 10. Range starts at two blocks and increases by one per 20,000 souls, up to seven. Take care near buildings.",
+      "title": "Shatter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hits have a 25% chance to stun and damage armor.$(br2)$(l)Disintegration$()$(br)Summoned swords and drives mark hard blocks. Hit a block again or turn off the boost to break it. Bedrock is immune.",
+      "title": "Tremor · Lv. 35"
+    }
+  ]
+}

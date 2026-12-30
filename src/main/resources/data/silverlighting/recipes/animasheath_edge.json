@@ -1,0 +1,52 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    "AXY",
+    "TBZ",
+    "SHW"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "slashblade:proudsoul_sphere",
+      "nbt": {
+        "SpecialAttackType": "silverlighting:murderous"
+      }
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    },
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:animasheath_iron",
+        "refine": 20,
+        "kill": 2000
+      }
+    },
+    "H": {
+      "item": "silverlighting:forgerheart"
+    },
+    "X": {
+      "tag": "minecraft:anvil"
+    },
+    "Y": {
+      "tag": "forge:storage_blocks/iron"
+    },
+    "Z": {
+      "tag": "minecraft:wool"
+    },
+    "W": {
+      "tag": "forge:heads"
+    }
+  },
+  "blade": "silverlighting:animasheath_edge",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

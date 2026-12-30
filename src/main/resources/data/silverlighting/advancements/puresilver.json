@@ -1,0 +1,34 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.puresilver"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.puresilver.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.puresilver\",ModelName:\"silverlighting:model/silver/puresilver.obj\",TextureName:\"silverlighting:model/silver/puresilver.png\",maxDamage:120,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:hope\"}}"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.puresilver\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:silverlighting"
+}

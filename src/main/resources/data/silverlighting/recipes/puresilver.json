@@ -1,0 +1,49 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    "GBB",
+    "NAD",
+    "SCW"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:storage_blocks/gold"
+    },
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "slashblade:proudsoul_sphere",
+      "nbt": {
+        "SpecialAttackType": "silverlighting:dedication"
+      }
+    },
+    "D": {
+      "tag": "forge:gems/diamond"
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:silverlighting",
+        "proud_soul": 3000,
+        "refine": 20
+      }
+    },
+    "C": {
+      "item": "slashblade:proudsoul_crystal"
+    },
+    "W": {
+      "tag": "forge:glass/colorless"
+    }
+  },
+  "blade": "silverlighting:puresilver",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "起步喵~",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "minecraft:wooden_sword",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "先做一把木剑，准备两块原木。把木剑斜放在工作台的左下角，沿对角线往右上摆好原木。$(br2)挥刀的节奏可以在拔刀剑的进度页查看喵。",
+      "title": "第一把刀"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:wooden_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:slashblade_wood"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "木偶、竹光、银纸竹光，这是最先要记住的三个名字。竹光的制作会随附属改变。$(br2)银纸到手后，去看$(l:silverlighting:workshop/first)从银纸到空鞘$()。",
+      "title": "竹光到银纸"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:slashblade_silverbamboo"
+    }
+  ]
+}

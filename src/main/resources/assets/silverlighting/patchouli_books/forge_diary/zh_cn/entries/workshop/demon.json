@@ -1,0 +1,23 @@
+{
+  "name": "妖鞘与居合",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.dokkaebisheath\",ModelName:\"silverlighting:model/silver/dokkaebisheath.obj\",TextureName:\"silverlighting:model/silver/dokkaebisheath.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:noutou\"}}",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "左侧放至少 1,000 杀的灵鞘，右侧放逆质耀魂。在铁砧上消耗 30 级。此处用的是灵鞘，空鞘无法代替。",
+      "item": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.dokkaebisheath\",ModelName:\"silverlighting:model/silver/dokkaebisheath.obj\",TextureName:\"silverlighting:model/silver/dokkaebisheath.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:noutou\"}}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "副手持一件会损耗耐久的物品，拔刀剑除外。主手妖鞘蓄力放开，吞入该物品并沿用它的剩余耐久。$(br2)替换时原物品不会返还。格挡每次扣掉最大耐久的四成，最低 40 点。",
+      "title": "噬刃"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "妖鞘每刻自行积蓄 250 FE，也能从外部充能。容量为 1,000,000 FE。$(br2)把充满的妖鞘留在快捷栏，切换到拔刀剑。周围 24 格内若有敌人，将耗尽能量发动居合。",
+      "title": "居合"
+    }
+  ]
+}

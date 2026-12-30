@@ -1,0 +1,20 @@
+{
+  "name": "In the beginning",
+  "category": "silverlighting:category_1",
+  "icon": "minecraft:oak_log",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You have nothing. The world has everything. Take apart the wood and bind it together in a different shape. A wooden sword cuts through the air, but this cannot be all there is."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:wooden_sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:slashblade_wood"
+    }
+  ]
+}

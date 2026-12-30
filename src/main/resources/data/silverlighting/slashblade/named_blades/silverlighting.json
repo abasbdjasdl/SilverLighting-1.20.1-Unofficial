@@ -1,0 +1,23 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:silverlighting",
+  "render": {
+    "model": "silverlighting:model/silver/silverlighting.obj",
+    "texture": "silverlighting:model/silver/silverlighting.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 3355647,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 2,
+    "max_damage": 60,
+    "slash_art": "silverlighting:dedication"
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 3
+    }
+  ]
+}

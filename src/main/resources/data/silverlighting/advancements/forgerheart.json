@@ -1,0 +1,32 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.forgerheart"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.forgerheart.desc"
+    },
+    "icon": {
+      "item": "silverlighting:forgerheart"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:forgerheart"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:brokenbamboo"
+}

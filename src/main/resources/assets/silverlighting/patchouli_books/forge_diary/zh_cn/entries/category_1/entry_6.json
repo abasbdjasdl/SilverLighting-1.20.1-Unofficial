@@ -1,0 +1,48 @@
+{
+  "name": "灵鞘",
+  "category": "silverlighting:category_1",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath\",ModelName:\"silverlighting:model/silver/sheath.obj\",TextureName:\"silverlighting:model/silver/sheath.png\",maxDamage:1,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dress\"}}",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "她将死去，她将归来。$(br2)创造奇迹吧，刀匠。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你在睡梦里重新握住她，醒来时掌心还留着一片温热的竹光残片。$(br2)她的离开并非死亡。总有办法，一定有办法……$(br2)你必然将她重铸。",
+      "title": "连心"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你锻成了一副奇妙的刀剑。你称其为奇迹的化身。$(br2)以这种方式，她回来了，回到了这具依然脆弱的躯体里。但这一次，折断绝不会再次让你们天人两隔。$(br2)尽管，是以这种暴力到无以复加的方式。",
+      "title": "灵躯"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "她再次折断了，但折断的只是脆弱的刀刃而已。$(br2)承载着她的意志的刀鞘，还留在你的手中。$(br2)脆弱的剑体无法铭刻刀铭，那便以更大的载体实行更少的功能，这就是你刻在刀鞘上的伪铭。$(br2)这也许意味着以后，她很难变成真正的妖刀…",
+      "title": "灵鞘"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "但眼下，还是她的陪伴更加重要。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "借助伪铭，只需要简单的归鞘，就可以让普通的刀剑成为她施展拔刀术的载体。$(br2)借助伪铭，她可以承载那些技术，除了仍然会断刀，她和真正带有刀铭的妖刀没什么两样。$(br2)故事只要如此下去，一定会越来越好的吧？",
+      "title": "归鞘"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:silverlighting"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:silverlighting_restore"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:puresilver"
+    }
+  ]
+}

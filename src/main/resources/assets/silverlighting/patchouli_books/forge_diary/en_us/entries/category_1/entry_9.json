@@ -1,0 +1,20 @@
+{
+  "name": "Proud Souls",
+  "category": "silverlighting:category_1",
+  "icon": "slashblade:proudsoul",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A faint light gathers where your enemies fell. You learn to tell the count of victories from the souls that fuel the forge."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/tiny"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/ingot"
+    }
+  ]
+}

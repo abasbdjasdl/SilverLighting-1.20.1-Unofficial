@@ -1,0 +1,54 @@
+{
+  "name": "荣耀之魂",
+  "category": "silverlighting:category_1",
+  "icon": "slashblade:proudsoul",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "杀敌的荣耀笼罩着你们。$(br2)这矜持的火焰，将点亮你们的灵魂。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你察觉到她身上凝聚出一股独特的力量。每当她杀死敌人，杀敌数就会增长。$(br2)另一份力量被称为耀魂。修刀、锻造、施展秘技，都要用到它。",
+      "title": "摄魂"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "耀魂值与击杀数，似乎也和她的成长息息相关。$(br2)如果没有足够的耀魂值和击杀数，也许就算收集够了材料，也无法将她锻造为接下来的形态……",
+      "title": "传火"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在她碎裂的瞬间，格外炽烈的火焰燃起，并最终留下了维持着火焰形状的，璀璨的紫色晶体。$(br2)触摸上去，还能感觉到些许压抑的温度。也许作为燃料会很高效。",
+      "title": "留痕"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这些晶体并非坚不可摧，但无论如何敲打，碾碎，它们都会回到固体火焰的形态。虽然每一个都变小了一些，但数量也变得更多。$(br2)你称呼它们为耀魂碎片。更小的那些，就叫做破碎的耀魂吧。",
+      "title": "碎耀"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "耀魂碎片的粉末是很好的修刀材料。将它和刀一起放上铁砧，在碎片恢复成晶体之前完成锻造。",
+      "title": "熔锋"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在合适的条件下，耀魂碎片可以被融化为液态，但这个状态的耀魂碎片会迅速挥发。$(br2)不过，只要有一个引子，就能让耀魂碎片的根本性质发生变化……$(br2)你向其中投入了精炼的铁锭。铁锭吸收了液态的耀魂，获得了与耀魂碎片相似但不完全相同的性质。",
+      "title": "铸铁"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "就叫它耀魂铁锭吧。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/tiny"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/ingot"
+    }
+  ]
+}

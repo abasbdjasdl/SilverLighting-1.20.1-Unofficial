@@ -1,0 +1,23 @@
+{
+  "name": "Repairing a blade",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "minecraft:anvil",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place the blade on the left and Proud Soul materials on the right. Review the result and cost before committing. Complete a normal repair to clear the broken status.",
+      "title": "Anvil repairs"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "A shard refines, unseals and restores fragile blades. Use regular soul materials to restore durability.",
+      "item": "silverlighting:brokenbamboo"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "For repairs, training and curse removal in one step, use a $(l:silverlighting:workshop/heart)Heart of the Smith$().",
+      "item": "silverlighting:forgerheart"
+    }
+  ]
+}

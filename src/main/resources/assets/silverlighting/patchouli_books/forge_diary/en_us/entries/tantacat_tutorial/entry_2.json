@@ -1,0 +1,23 @@
+{
+  "name": "Reading the blade",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "slashblade:slashblade",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kills record victories. Proud Souls power skills and recipes. Refines come from the anvil. A recipe checks each requirement separately. Spare souls do not make up for missing kills.",
+      "title": "Training"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A single item type can contain different named blades. Renaming it on an anvil changes the label. It does not turn an empty sheath into a Spirit Sheath.",
+      "title": "Identity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep up the attack and vary your moves to build rank. At high rank, refines and experience levels affect damage. A thousand kills grants Fiercer Edge.",
+      "title": "Rank"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Into the labyrinth",
+  "category": "silverlighting:category_4",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yasha\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In the labyrinth you hear the story of a smith and a blade. A family’s last work has passed into unfamiliar hands."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)A tale from the archive$()$(br2)This story takes place in the Twilight Forest. You can read it without installing that mod."
+    }
+  ]
+}

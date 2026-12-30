@@ -1,0 +1,28 @@
+{
+  "name": "戾华",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath_spite\",ModelName:\"silverlighting:model/minecraft/spite.obj\",TextureName:\"silverlighting:model/minecraft/spite.png\",maxDamage:70,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:destroy\"}}",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_stone",
+      "text": "石露台 · 3,000 魂。铁锭附魔力量。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_spite",
+      "text": "徒形至少 10,000 魂。崩毁宝珠。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "向前推出扇形气浪，击退敌人并破坏较软的方块。消耗现有耀魂的 0.2%，至少 10 点。$(br2)每有 20,000 点耀魂，范围多 1 格，从 2 格增至最多 7 格。使用前留意附近的建筑。",
+      "title": "崩毁"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "命中有四分之一概率眩晕敌人并损伤护甲。$(br2)$(l)崩解$()$(br)幻影剑或剑气会标记坚硬的方块。再次命中或关闭增幅时尝试破坏标记的方块。无法破坏基岩。",
+      "title": "震颤 · 35 级"
+    }
+  ]
+}

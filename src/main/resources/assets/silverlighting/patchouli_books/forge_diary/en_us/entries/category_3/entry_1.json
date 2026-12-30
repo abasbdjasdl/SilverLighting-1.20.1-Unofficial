@@ -1,0 +1,76 @@
+{
+  "name": "Shared techniques",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:slashblade_white",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "These plates show classic sword forms. Follow the captions and the Resharped advancements for current inputs. Use the item to attack and sneak to lock on. Only ground A1 and A2 deal damage with an empty sheath.",
+      "title": "Reading the plates"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_3_0.png"
+      ],
+      "text": "Upper Slash · Sneak, move backward and attack on the ground."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_5_0.png"
+      ],
+      "text": "Classic cleave · Watch where the target lands."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_7_0.png",
+        "silverlighting:textures/diary/technique_1_7_1.png",
+        "silverlighting:textures/diary/technique_1_7_2.png",
+        "silverlighting:textures/diary/technique_1_7_3.png"
+      ],
+      "text": "Hold the use key after Upper Slash to jump."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_9_0.png",
+        "silverlighting:textures/diary/technique_1_9_1.png",
+        "silverlighting:textures/diary/technique_1_9_2.png",
+        "silverlighting:textures/diary/technique_1_9_3.png",
+        "silverlighting:textures/diary/technique_1_9_4.png"
+      ],
+      "text": "Strike three times in the air. Pause after the second for the other route."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_11_0.png",
+        "silverlighting:textures/diary/technique_1_11_1.png",
+        "silverlighting:textures/diary/technique_1_11_2.png"
+      ],
+      "text": "Sheathing · Time the next attack for a quick charge."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_13_0.png",
+        "silverlighting:textures/diary/technique_1_13_1.png",
+        "silverlighting:textures/diary/technique_1_13_2.png"
+      ],
+      "text": "Aerial Cleave · Sneak, move back and attack in midair."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_17_0.png",
+        "silverlighting:textures/diary/technique_1_17_1.png",
+        "silverlighting:textures/diary/technique_1_17_2.png",
+        "silverlighting:textures/diary/technique_1_17_3.png"
+      ],
+      "text": "Just Guard · Stand still with an intact blade enchanted with Thorns. Face the attack and sneak just before impact."
+    }
+  ]
+}

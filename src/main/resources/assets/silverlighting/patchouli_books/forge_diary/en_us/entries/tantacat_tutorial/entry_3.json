@@ -1,0 +1,39 @@
+{
+  "name": "Soul materials",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "slashblade:proudsoul",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Use Proud Souls for repairs and crafting. Keep some enchanted materials for the Rodai routes.",
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/tiny"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/soul"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/ingot"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "slashblade:material/sphere_smelting"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Blast a plain sphere into a crystal, then a crystal into a Trapezohedron. Save your inscribed materials for the stand. Smelting can erase their inscriptions.",
+      "title": "Blast furnace"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Needed for Spirit Sheath “Silver Bamboo” and higher Rodai.",
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Dedication and Hope",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.puresilver\",ModelName:\"silverlighting:model/silver/puresilver.obj\",TextureName:\"silverlighting:model/silver/puresilver.png\",maxDamage:120,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:hope\"}}",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Dedication breaks the bamboo blade in exchange for regeneration, strength, resistance, speed, jump boost and absorption. First raise Sharpness to V on the blade, then use a Proud Soul Ingot with Sharpness on a blade stand.",
+      "item": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.silverlighting\",ModelName:\"silverlighting:model/silver/silverlighting.obj\",TextureName:\"silverlighting:model/silver/silverlighting.png\",maxDamage:60,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dedication\"}}"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:puresilver",
+      "text": "At least 3,000 souls and 20 refines on the bottom-left blade. Put a Dedication sphere in the middle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Release a charged art to leave your blade on a stand. Every 5 ticks it spends 5 souls on a sword shower until its reserves run out. Interact with or hit the stand to reclaim your blade. Only its caster can take it.",
+      "title": "Hope"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use a Super Art to switch between Dedication and Hope. Dedication spends souls to keep one durability. A shortfall breaks the blade and creates a vortex that throws targets upward after 8 seconds.",
+      "title": "Pure Silver"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Spend 2 souls to save the last durability on a hit.$(br2)$(l)Clarity$()$(br)Hope steals 3% life and spends 50 souls to heal 1 HP at or below a quarter health. Dedication rains healing swords around you.",
+      "title": "Soul Forge · Lv. 15"
+    }
+  ]
+}

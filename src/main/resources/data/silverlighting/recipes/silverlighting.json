@@ -1,0 +1,36 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    "LSB",
+    "IBR",
+    "HIT"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "S": {
+      "tag": "forge:string"
+    },
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "I": {
+      "item": "slashblade:proudsoul_ingot"
+    },
+    "R": {
+      "tag": "forge:dyes/red"
+    },
+    "H": {
+      "item": "silverlighting:sheath"
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  },
+  "blade": "silverlighting:silverlighting",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

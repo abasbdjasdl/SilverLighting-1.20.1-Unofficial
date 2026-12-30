@@ -1,0 +1,33 @@
+{
+  "name": "献身与希冀",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.puresilver\",ModelName:\"silverlighting:model/silver/puresilver.obj\",TextureName:\"silverlighting:model/silver/puresilver.png\",maxDamage:120,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:hope\"}}",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "献身会折断这把竹刃，换来生命恢复、力量、抗性、速度、跳跃提升和伤害吸收。先把刀上的锋利升到 V，再用带锋利的耀魂铁锭在刀挂台复制献身。",
+      "item": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.silverlighting\",ModelName:\"silverlighting:model/silver/silverlighting.obj\",TextureName:\"silverlighting:model/silver/silverlighting.png\",maxDamage:60,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dedication\"}}"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:puresilver",
+      "text": "左下角的灵鞘银纸至少 3,000 耀魂、20 锻。正中放献身宝珠。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蓄力放开，刀会立在面前。每 5 刻花费 5 点耀魂，在四周降下剑雨。耀魂不足时停下。$(br2)交互或敲击即可收回，只有你能取回自己的刀。",
+      "title": "希冀"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在献身与希冀之间用超级 SA 切换。澄心施展献身时会尽量保留最后 1 点耐久，用耀魂弥补损耗。不足时会折断并形成引力场，8 秒后击飞目标。",
+      "title": "银纸澄心"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "攻击即将耗尽耐久时，消耗 2 点耀魂保住最后 1 点耐久。$(br2)$(l)明澈$()$(br)希冀形态下，生命不高于四分之一时消耗 50 魂回复 1 点，命中吸收伤害的 3%。献身形态下，会在身边降下能治疗你的幻影剑。",
+      "title": "铸魂锻刃 · 15 级"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "silverlighting:replace_sheath",
+  "category": "equipment",
+  "pattern": [
+    " BI",
+    "PRB",
+    "SP "
+  ],
+  "key": {
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "I": {
+      "type": "silverlighting:enchanted_ingot",
+      "enchantment": "minecraft:unbreaking"
+    },
+    "P": {
+      "item": "slashblade:proudsoul"
+    },
+    "R": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:rodai_diamond",
+        "proud_soul": 3500,
+        "kill": 500
+      }
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:animasheath",
+        "proud_soul": 2000,
+        "kill": 200
+      }
+    }
+  },
+  "blade": "silverlighting:animasheath_diamond",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

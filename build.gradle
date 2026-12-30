@@ -1,0 +1,59 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'io.github.abasbdjasdl'
+version = modVersion
+base.archivesName = 'silverlighting'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file("run/${name}")
+            mods {
+                silverlighting { source sourceSets.main }
+            }
+            args '--mixin', 'silverlighting.mixins.json'
+        }
+        client {}
+        server { args '--nogui' }
+    }
+}
+
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
+    implementation fg.deobf('maven.modrinth:slashblade-resharped:kFO0RCtW')
+    implementation fg.deobf('maven.modrinth:patchouli:94dtOLgZ')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+jar {
+    manifest.attributes('MixinConfigs': 'silverlighting.mixins.json', 'Implementation-Version': project.version)
+    from(files('LICENSE', 'LICENSE-SilverLighting-MIT.txt', 'NOTICE.md')) { into 'META-INF' }
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    finalizedBy 'reobfJar'
+}
+
+// Opt-in test mod for a disposable Forge server. Never included in the release jar.
+tasks.register('qaJar', Jar) {
+    from sourceSets.test.output
+    archiveFileName = 'silverlighting-qa.jar'
+    destinationDirectory = layout.buildDirectory.dir('qa')
+    finalizedBy 'reobfQaJar'
+}
+reobf { qaJar {} }

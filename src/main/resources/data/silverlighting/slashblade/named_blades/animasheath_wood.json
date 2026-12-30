@@ -1,0 +1,23 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_wood",
+  "render": {
+    "model": "silverlighting:model/minecraft/drape.obj",
+    "texture": "silverlighting:model/minecraft/wood.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 15713153,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 1,
+    "max_damage": 40,
+    "slash_art": "silverlighting:leafswim"
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:feather_falling",
+      "lvl": 2
+    }
+  ]
+}

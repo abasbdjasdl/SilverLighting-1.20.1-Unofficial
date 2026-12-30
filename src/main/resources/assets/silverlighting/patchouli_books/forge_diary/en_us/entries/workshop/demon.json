@@ -1,0 +1,23 @@
+{
+  "name": "Dokkaebi Sheath",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.dokkaebisheath\",ModelName:\"silverlighting:model/silver/dokkaebisheath.obj\",TextureName:\"silverlighting:model/silver/dokkaebisheath.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:noutou\"}}",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Use a Spirit Sheath with 1,000 or more kills and an Inverse Proud Soul on an anvil. This costs 30 levels. An empty sheath will not do.",
+      "item": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.dokkaebisheath\",ModelName:\"silverlighting:model/silver/dokkaebisheath.obj\",TextureName:\"silverlighting:model/silver/dokkaebisheath.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:noutou\"}}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hold a damageable non-blade tool in the off hand. Charge and release Devour to consume it and use its remaining durability. Replacing the tool destroys it. Each guard spends 40% of its maximum durability, at least 40.",
+      "title": "Devour"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The sheath gains 250 FE per tick and accepts external energy up to 1,000,000 FE. Keep it fully charged in your hotbar and switch to a blade. If targets are within 24 blocks, Iai consumes the charge and strikes them.",
+      "title": "Iai"
+    }
+  ]
+}

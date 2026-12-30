@@ -1,0 +1,33 @@
+{
+  "name": "八技铸心",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:forgerheart",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:forgerheart",
+      "text": "下界之星放在正中。八枚耀魂宝珠必须各自带有不同的 SA。空白、重复或无效的宝珠都不算。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把刀放上刀挂台。选刀上已经满级的一种附魔，主手拿带同种附魔的耀魂铁锭，左键敲击。$(br2)八种招式可以取自不同系列，合成前先核对宝珠上的 SA。",
+      "title": "收集宝珠"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "在铁砧右侧放锻铸者之心，消耗 1 级。左侧的刀会修好并去除诅咒，另得 100 杀敌、8,000 耀魂和 5 锻。",
+      "item": "silverlighting:forgerheart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "将带有魔纹病的刀魂结晶置于铁砧左侧，右侧放锻铸者之心，消耗 1 级，得到逆质耀魂。",
+      "item": "silverlighting:anticrystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用它敲击放着刀的刀挂台，按材料上记录的数量扣除杀敌、耀魂与锻造。取出刀上的特殊效果，刀会同时被封印并变得脆弱。$(br2)脆弱的刀耗尽耐久会消失。先用残片在铁砧上恢复。",
+      "title": "逆质耀魂"
+    }
+  ]
+}

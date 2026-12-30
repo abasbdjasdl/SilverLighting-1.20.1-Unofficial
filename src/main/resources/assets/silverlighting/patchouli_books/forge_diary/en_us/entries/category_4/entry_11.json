@@ -1,0 +1,12 @@
+{
+  "name": "A moon upon the blade",
+  "category": "silverlighting:category_4",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yuzukitukumo\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A borrowed memory finds a voice in the blade. Some time later, she begins to call this place home."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Single blade",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:slashblade",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "For Combo A, attack four times. Pause after the second hit for C, or after the third for B. With Strength or Hunger, Combo A can extend to five hits.",
+      "title": "Ground combos"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_2_3_0.png",
+        "silverlighting:textures/diary/technique_2_3_1.png",
+        "silverlighting:textures/diary/technique_2_3_2.png"
+      ],
+      "text": "The first two motions lead with the sheath."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_2_5_0.png",
+        "silverlighting:textures/diary/technique_2_5_1.png",
+        "silverlighting:textures/diary/technique_2_5_2.png",
+        "silverlighting:textures/diary/technique_2_5_3.png",
+        "silverlighting:textures/diary/technique_2_5_4.png",
+        "silverlighting:textures/diary/technique_2_5_5.png"
+      ],
+      "text": "A classic sequence. A pause changes the combo."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_2_7_0.png",
+        "silverlighting:textures/diary/technique_2_7_1.png",
+        "silverlighting:textures/diary/technique_2_7_2.png",
+        "silverlighting:textures/diary/technique_2_7_3.png"
+      ],
+      "text": "Rapid Slash · Sneak, move forward and attack. Hold for Rising Star."
+    }
+  ]
+}

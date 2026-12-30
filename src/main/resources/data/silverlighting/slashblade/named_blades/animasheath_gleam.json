@@ -1,0 +1,29 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_gleam",
+  "render": {
+    "model": "silverlighting:model/minecraft/gleam.obj",
+    "texture": "silverlighting:model/minecraft/gleam.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 16762134,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 0.8,
+    "max_damage": 30,
+    "slash_art": "silverlighting:spell",
+    "special_effects": [
+      "silverlighting:spell_weave"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:thorns",
+      "lvl": 2
+    }
+  ]
+}

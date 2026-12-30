@@ -1,0 +1,14 @@
+{
+  "name": "silverlighting.patchouli.forge_diary.title",
+  "landing_text": "silverlighting.patchouli.forge_diary.landing_text",
+  "subtitle": "silverlighting.patchouli.forge_diary.subtitle",
+  "use_resource_pack": true,
+  "show_progress": false,
+  "version": 0,
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "creative_tab": "silverlighting:main",
+  "text_color": "2e221a",
+  "header_color": "69391e",
+  "link_color": "28635d",
+  "link_hover_color": "93391d"
+}

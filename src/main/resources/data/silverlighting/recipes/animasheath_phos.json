@@ -1,0 +1,54 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    "AXY",
+    "TBZ",
+    "SHW"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "slashblade:proudsoul_sphere",
+      "nbt": {
+        "SpecialAttackType": "silverlighting:recrystal"
+      }
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    },
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:animasheath_diamond"
+      }
+    },
+    "H": {
+      "item": "silverlighting:forgerheart"
+    },
+    "X": {
+      "item": "minecraft:end_crystal"
+    },
+    "Y": {
+      "tag": "forge:storage_blocks/diamond"
+    },
+    "Z": {
+      "tag": "forge:ores/diamond"
+    },
+    "W": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:diamond_sword",
+      "nbt": {
+        "Damage": 1560
+      }
+    }
+  },
+  "blade": "silverlighting:animasheath_phos",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

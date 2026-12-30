@@ -1,0 +1,34 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.animasheath_drape"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.animasheath_drape.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_drape\",ModelName:\"silverlighting:model/minecraft/drape.obj\",TextureName:\"silverlighting:model/minecraft/drape.png\",maxDamage:60,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:leafswim\"}}"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_drape\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:animasheath_wood"
+}

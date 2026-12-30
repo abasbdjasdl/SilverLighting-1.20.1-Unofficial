@@ -1,0 +1,52 @@
+{
+  "name": "鞘",
+  "category": "silverlighting:category_1",
+  "icon": "silverlighting:sheath",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "无论你如何祈祷，这个世界上没有神明。$(br2)你能依靠的，会回应你的，只有你自己。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你当然会振作起来。这里远远不是故事的终点。$(br)你再次握紧手中的鞘。如她所说的，只要这把鞘还在，她就从未离开你的身边。$(br2)该继续向前走了。别忘了带上她。",
+      "title": "重振"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "她为你留下了她。$(br)失去刀刃的鞘只能勉强打出两击，但你依稀感受得到，在她的躯体内，她还给你留下了更多东西。$(br2)去使用她。这是她的愿望，是她们共同的愿望。",
+      "title": "抉择"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "故事在此处产生了分歧。$(br)……她还在这里。在这具失去了形貌的躯体之外，她在挣扎。$(br2)她想回来。她想继续为你而战。$(br)去回应她。哪怕这注定是一条艰难的道路……但，一路走来克服过的困难，难道还少吗？",
+      "title": "奇迹？"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_wooden"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_iron"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_golden"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_diamond"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以上露台配方的银纸位都可以换成至少百杀的鞘。$(br2)想沿着她的故事继续走下去，请读$(l:silverlighting:workshop/dream)梦中的竹片$()。",
+      "title": "鞘与刀"
+    }
+  ]
+}

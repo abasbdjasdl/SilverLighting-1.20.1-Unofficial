@@ -1,0 +1,23 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_stone",
+  "render": {
+    "model": "silverlighting:model/minecraft/spite.obj",
+    "texture": "silverlighting:model/minecraft/stone.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 9342598,
+    "color_inverse": true
+  },
+  "properties": {
+    "attack_base": 1.5,
+    "max_damage": 40,
+    "slash_art": "silverlighting:destroy"
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:power",
+      "lvl": 5
+    }
+  ]
+}

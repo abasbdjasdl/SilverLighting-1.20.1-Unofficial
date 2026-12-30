@@ -1,0 +1,67 @@
+{
+  "name": "Summoned swords",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:proudsoul_sphere",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use a bewitched blade with Power and enough souls. Check Controls for the summon key. The flying blade and taunt plates are historical forms.",
+      "title": "Summoning"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_3_0.png",
+        "silverlighting:textures/diary/technique_4_3_1.png"
+      ],
+      "text": "Tap Summon to fire a sword."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_5_0.png"
+      ],
+      "text": "Archive · Flying Blade."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_7_0.png"
+      ],
+      "text": "Hold Summon for Spiral Swords."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_9_0.png",
+        "silverlighting:textures/diary/technique_4_9_1.png"
+      ],
+      "text": "Lock on and move forward. Hold and release Summon."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_11_0.png",
+        "silverlighting:textures/diary/technique_4_11_1.png"
+      ],
+      "text": "Lock on and move back. Hold Summon."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_13_0.png",
+        "silverlighting:textures/diary/technique_4_13_1.png"
+      ],
+      "text": "Lock on, move back then forward and hold Summon."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_4_15_0.png",
+        "silverlighting:textures/diary/technique_4_15_1.png"
+      ],
+      "text": "Archive · Super Taunt."
+    }
+  ]
+}

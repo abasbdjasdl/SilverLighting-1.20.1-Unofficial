@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.silverlighting"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.silverlighting.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.silverlighting\",ModelName:\"silverlighting:model/silver/silverlighting.obj\",TextureName:\"silverlighting:model/silver/silverlighting.png\",maxDamage:60,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dedication\"}}"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.silverlighting\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:brokenbamboo",
+  "rewards": {
+    "recipes": [
+      "silverlighting:puresilver",
+      "silverlighting:forgerheart"
+    ]
+  }
+}

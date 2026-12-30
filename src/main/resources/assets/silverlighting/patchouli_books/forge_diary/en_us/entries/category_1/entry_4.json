@@ -1,0 +1,17 @@
+{
+  "name": "Silver Bamboo",
+  "category": "silverlighting:category_1",
+  "icon": "slashblade:slashblade_silverbamboo",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wrapped in silver paper, she looks like a true named blade in the rising sun. She has never wavered. Pick up the black sheath and keep walking."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Break Silver Bamboo at 100 kills or more. If already broken, repair it fully first.",
+      "title": "A hundred kills"
+    }
+  ]
+}

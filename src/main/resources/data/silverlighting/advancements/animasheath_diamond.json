@@ -1,0 +1,39 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.animasheath_diamond"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.animasheath_diamond.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_diamond\",ModelName:\"silverlighting:model/minecraft/diamond.obj\",TextureName:\"silverlighting:model/minecraft/diamond.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:recrystal\"}}"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_diamond\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:animasheath",
+  "rewards": {
+    "recipes": [
+      "silverlighting:animasheath_phos"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:puresilver",
+  "render": {
+    "model": "silverlighting:model/silver/puresilver.obj",
+    "texture": "silverlighting:model/silver/puresilver.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 16121850,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 2.2,
+    "max_damage": 120,
+    "slash_art": "silverlighting:hope",
+    "special_effects": [
+      "silverlighting:soul_forge"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "A thousand edges",
+  "description": "Names, legends and alternate paths from the smith’s archive.",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yamato\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 4
+}

@@ -1,0 +1,53 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    "AXY",
+    "TBZ",
+    "SHW"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "slashblade:proudsoul_sphere",
+      "nbt": {
+        "SpecialAttackType": "silverlighting:leafswim"
+      }
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    },
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:animasheath_wood",
+        "proud_soul": 2000,
+        "refine": 10,
+        "kill": 500
+      }
+    },
+    "H": {
+      "item": "silverlighting:forgerheart"
+    },
+    "X": {
+      "tag": "forge:nuggets/gold"
+    },
+    "Y": {
+      "tag": "minecraft:leaves"
+    },
+    "Z": {
+      "tag": "forge:nuggets/gold"
+    },
+    "W": {
+      "tag": "forge:feathers"
+    }
+  },
+  "blade": "silverlighting:animasheath_drape",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

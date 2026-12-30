@@ -1,0 +1,23 @@
+{
+  "name": "刀的属性喵~",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "slashblade:slashblade",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)杀敌数$()记录用刀击败过多少敌人。$(br2)$(l)耀魂值$()会用于释放技能和合成。$(br2)$(l)锻造数$()可以用铁砧提升。$(br2)合成要求会分别检查这三项，不能用多余的耀魂抵扣杀敌数。",
+      "title": "修行三项"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "同一类拔刀剑可以有不同的刀铭。在铁砧上改名只会改变显示的名字。$(br2)如果配方需要灵鞘，把空鞘改名成灵鞘是行不通的喵。",
+      "title": "刀铭与名字"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "持续命中、变化连段可以提高战斗评级。评级足够高时，刀的锻造数和你的经验等级会影响额外伤害。$(br2)修行达到千杀还会获得凶狠利刃状态。",
+      "title": "评级"
+    }
+  ]
+}

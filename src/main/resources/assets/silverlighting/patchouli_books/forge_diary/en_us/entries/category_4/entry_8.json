@@ -1,0 +1,32 @@
+{
+  "name": "Other paths",
+  "category": "silverlighting:category_4",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath_drape\",ModelName:\"silverlighting:model/minecraft/drape.obj\",TextureName:\"silverlighting:model/minecraft/drape.png\",maxDamage:60,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:leafswim\"}}",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Five bodies, five wishes. The last one no longer claims to be unbreakable. She asks only to fight beside you."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_drape"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_spite"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_edge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_gleam"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_phos"
+    }
+  ]
+}

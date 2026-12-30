@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MPL-2.0 AND MIT"
+issueTrackerURL="https://github.com/abasbdjasdl/SilverLighting-1.20.1-Unofficial/issues"
+
+[[mods]]
+modId="silverlighting"
+version="${file.jarVersion}"
+displayName="未尽之事 · SilverLighting (Unofficial)"
+authors="tantacat & fliveghost, abasbdjasdl"
+description='''未尽之事 1.12.2-2.0.3 的非官方重锋移植。以银纸竹光的空鞘为起点，重铸灵鞘与灵域刀。'''
+
+[[dependencies.silverlighting]]
+modId="forge"
+mandatory=true
+versionRange="[47.2,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.silverlighting]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.silverlighting]]
+modId="slashblade"
+mandatory=true
+versionRange="[1.9.65,1.10)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.silverlighting]]
+modId="patchouli"
+mandatory=true
+versionRange="[1.20.1-84,)"
+ordering="AFTER"
+side="BOTH"

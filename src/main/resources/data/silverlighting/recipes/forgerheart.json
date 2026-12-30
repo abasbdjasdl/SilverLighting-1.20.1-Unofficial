@@ -1,0 +1,19 @@
+{
+  "type": "silverlighting:forgerheart",
+  "pattern": [
+    "AAA",
+    "ANA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "slashblade:proudsoul_sphere"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "silverlighting:forgerheart"
+  }
+}

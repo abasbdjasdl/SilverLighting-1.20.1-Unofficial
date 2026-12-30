@@ -1,0 +1,37 @@
+{
+  "name": "What remains",
+  "category": "silverlighting:category_1",
+  "icon": "silverlighting:sheath",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Her wish is that you put the sheath to use. You tighten your grip. She is still here."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_wooden"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_stone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_iron"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_golden"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:rodai_diamond"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use a sheath with 100 kills in these Rodai recipes. For the next part of her story, read $(l:silverlighting:workshop/dream)A shard in a dream$().",
+      "title": "The next step"
+    }
+  ]
+}

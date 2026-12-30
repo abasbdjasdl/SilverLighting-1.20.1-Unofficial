@@ -1,0 +1,52 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    "AXY",
+    "TBZ",
+    "SHW"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "slashblade:proudsoul_sphere",
+      "nbt": {
+        "SpecialAttackType": "silverlighting:spell"
+      }
+    },
+    "T": {
+      "item": "slashblade:proudsoul_trapezohedron"
+    },
+    "B": {
+      "item": "silverlighting:brokenbamboo"
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:animasheath_gold",
+        "refine": 10,
+        "proud_soul": 4000
+      }
+    },
+    "H": {
+      "item": "silverlighting:forgerheart"
+    },
+    "X": {
+      "tag": "forge:gems/emerald"
+    },
+    "Y": {
+      "tag": "forge:storage_blocks/gold"
+    },
+    "Z": {
+      "item": "minecraft:flint"
+    },
+    "W": {
+      "item": "minecraft:enchanting_table"
+    }
+  },
+  "blade": "silverlighting:animasheath_gleam",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

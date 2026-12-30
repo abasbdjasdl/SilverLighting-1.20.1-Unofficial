@@ -1,0 +1,30 @@
+{
+  "name": "魂焰永燃",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:proudsoul_crystal",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "将刀放在刀挂台上，用材料敲击。动手前看清材料带的词条，普通结晶和记录了特效的结晶用途不同。",
+      "item": "slashblade:bladestand_1"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_6_5_0.png"
+      ],
+      "text": "旧谱 · 刻印。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "附魔耀魂铁锭可以复制 SA。刻有招式的耀魂宝珠能将这项 SA 交给另一把允许更换招式的刀。",
+      "title": "复制招式"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使用空白刀魂结晶尝试取出 SE。有的特效需要额外材料。带有特效的结晶能将它交给另一把刀。$(br2)要取出魔纹病，请查看$(l:silverlighting:workshop/gleam)刹明$()。",
+      "title": "取出特效"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "A rusted edge",
+  "category": "silverlighting:category_2",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.sabigatana\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You find a blade in a monster’s hand. Time has eaten into her name. A dream of an armored giant follows you home."
+    }
+  ]
+}

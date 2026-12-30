@@ -1,0 +1,29 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_drape",
+  "render": {
+    "model": "silverlighting:model/minecraft/drape.obj",
+    "texture": "silverlighting:model/minecraft/drape.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 15713153,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 1,
+    "max_damage": 60,
+    "slash_art": "silverlighting:leafswim",
+    "special_effects": [
+      "silverlighting:pneuma"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:feather_falling",
+      "lvl": 2
+    }
+  ]
+}

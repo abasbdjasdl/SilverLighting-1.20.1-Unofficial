@@ -1,0 +1,38 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.sheath"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.sheath.desc"
+    },
+    "icon": {
+      "item": "silverlighting:sheath"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/deepslate_tiles.png"
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:sheath"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "silverlighting:forge_diary",
+      "silverlighting:silverlighting"
+    ]
+  }
+}

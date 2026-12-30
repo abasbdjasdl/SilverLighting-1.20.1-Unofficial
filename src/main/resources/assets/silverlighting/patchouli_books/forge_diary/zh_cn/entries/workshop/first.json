@@ -1,0 +1,37 @@
+{
+  "name": "从银纸到空鞘",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:sheath",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "用银纸竹光斩敌。看刀上的杀敌数，达到 $(l)100$() 后再耗尽耐久。此时刀刃折断，留下$(l)鞘$()。",
+      "item": "slashblade:slashblade_silverbamboo"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在断刀状态下补到 100 杀，银纸不会立刻变鞘。先用铁砧把银纸修到解除折断，再让它折断一次。$(br2)到手的鞘会留下原刀的杀敌数、耀魂值、锻造数、附魔和自定义名字。",
+      "title": "如果先断了刀"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "地面连击 A 的头两击能用鞘打伤敌人，后续招式没有伤害。鞘不能蓄力释放 SA。",
+      "item": "silverlighting:sheath"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "工作台和锻造台上，要求银纸竹光的位置也能放鞘。折断条件由鞘满足，其余条件照旧。$(br2)例如要求千杀、万魂、一锻和锋利 III 的配方，少一项也不行。",
+      "title": "银纸的替代材料"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:slashblade_silverbamboo"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:forge_diary",
+      "text": "书与一枚竹光残片，也可以给同行的刀匠再做一本。"
+    }
+  ]
+}

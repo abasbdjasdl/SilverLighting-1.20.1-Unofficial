@@ -1,0 +1,24 @@
+{
+  "name": "Spirit Sheath",
+  "category": "silverlighting:category_1",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath\",ModelName:\"silverlighting:model/silver/sheath.obj\",TextureName:\"silverlighting:model/silver/sheath.png\",maxDamage:1,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dress\"}}",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You wake with a warm bamboo shard in your palm. This time only the blade will break. The name you inscribe on her sheath will stay with you."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:silverlighting"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:silverlighting_restore"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:puresilver"
+    }
+  ]
+}

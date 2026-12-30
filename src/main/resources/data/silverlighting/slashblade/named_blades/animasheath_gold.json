@@ -1,0 +1,23 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_gold",
+  "render": {
+    "model": "silverlighting:model/minecraft/gleam.obj",
+    "texture": "silverlighting:model/minecraft/gold.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 16762134,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 0.8,
+    "max_damage": 40,
+    "slash_art": "silverlighting:spell"
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:thorns",
+      "lvl": 2
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "刀的状态喵~",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "slashblade:slashblade_silverbamboo",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "当前耐久耗尽时，部分刀会直接消失，部分刀只会折断。折断后攻击和招式受到限制。$(br2)要让银纸留下空鞘，请确保折断时已经达到 100 杀。",
+      "title": "折断与完好"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "已有附魔的刀可以尝试用铁砧命名，唤醒妖刀的力量。封印会限制招式。$(br2)灵鞘初始处于封印状态，仍能使用变装。用一枚竹光残片和 30 级经验可以解封。",
+      "title": "妖刀与封印"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "逆质耀魂提取特效后，刀会变得脆弱。$(br2)不要等它断掉！把刀和竹光残片放上铁砧，解除封印并恢复不毁性。",
+      "title": "脆弱"
+    }
+  ]
+}

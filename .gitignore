@@ -1,0 +1,13 @@
+/.gradle/
+/build/
+/out/
+/run*/
+/.idea/
+*.iml
+/.vscode/
+*.log
+*.hprof
+*.class
+.classpath
+.project
+.settings/

@@ -1,0 +1,29 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_edge",
+  "render": {
+    "model": "silverlighting:model/minecraft/edge.obj",
+    "texture": "silverlighting:model/minecraft/edge.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 14671839,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 2.3,
+    "max_damage": 80,
+    "slash_art": "silverlighting:murderous",
+    "special_effects": [
+      "silverlighting:blooded"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 5
+    }
+  ]
+}

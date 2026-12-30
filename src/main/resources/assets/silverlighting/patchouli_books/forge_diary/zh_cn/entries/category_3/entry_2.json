@@ -1,0 +1,44 @@
+{
+  "name": "单刀剑技",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:slashblade",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A 路线连续四次出刀。第二击后停顿再出刀，转入 C。第三击后停顿再连续出刀，转入 B。$(br2)力量或饥饿状态下，A 路线可以继续到第五击。",
+      "title": "地面连击"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_2_3_0.png",
+        "silverlighting:textures/diary/technique_2_3_1.png",
+        "silverlighting:textures/diary/technique_2_3_2.png"
+      ],
+      "text": "藏刃拔刀。前两击以鞘击起手。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_2_5_0.png",
+        "silverlighting:textures/diary/technique_2_5_1.png",
+        "silverlighting:textures/diary/technique_2_5_2.png",
+        "silverlighting:textures/diary/technique_2_5_3.png",
+        "silverlighting:textures/diary/technique_2_5_4.png",
+        "silverlighting:textures/diary/technique_2_5_5.png"
+      ],
+      "text": "六方出势旧谱。通过停顿改变连击。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_2_7_0.png",
+        "silverlighting:textures/diary/technique_2_7_1.png",
+        "silverlighting:textures/diary/technique_2_7_2.png",
+        "silverlighting:textures/diary/technique_2_7_3.png"
+      ],
+      "text": "迅冲斩。地面潜行、前进并按使用键，按住可接升星。"
+    }
+  ]
+}

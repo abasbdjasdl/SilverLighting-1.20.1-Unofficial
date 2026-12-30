@@ -1,0 +1,34 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.animasheath_spite"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.animasheath_spite.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_spite\",ModelName:\"silverlighting:model/minecraft/spite.obj\",TextureName:\"silverlighting:model/minecraft/spite.png\",maxDamage:70,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:destroy\"}}"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_spite\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:animasheath_stone"
+}

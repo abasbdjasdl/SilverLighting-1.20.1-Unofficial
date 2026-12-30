@@ -1,0 +1,35 @@
+{
+  "name": "Paired blades",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:slashblade_bamboo",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The old plates record alternating blades. Available combos depend on the blade in Resharped. When holding two boost blades, sneak while pressing the boost key to control the off hand.",
+      "title": "Paired forms"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_3_3_0.png",
+        "silverlighting:textures/diary/technique_3_3_1.png",
+        "silverlighting:textures/diary/technique_3_3_2.png",
+        "silverlighting:textures/diary/technique_3_3_3.png",
+        "silverlighting:textures/diary/technique_3_3_4.png",
+        "silverlighting:textures/diary/technique_3_3_5.png",
+        "silverlighting:textures/diary/technique_3_3_6.png",
+        "silverlighting:textures/diary/technique_3_3_7.png"
+      ],
+      "text": "Classic sequence · successive paired cuts."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_3_5_0.png",
+        "silverlighting:textures/diary/technique_3_5_1.png"
+      ],
+      "text": "Classic sequence · crossing strikes."
+    }
+  ]
+}

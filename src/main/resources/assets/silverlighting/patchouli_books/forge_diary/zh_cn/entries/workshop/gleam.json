@@ -1,0 +1,38 @@
+{
+  "name": "刹明",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath_gleam\",ModelName:\"silverlighting:model/minecraft/gleam.obj\",TextureName:\"silverlighting:model/minecraft/gleam.png\",maxDamage:30,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:spell\"}}",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_gold",
+      "text": "金露台 · 1,000 魂、10 锻。铁锭附魔荆棘。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_gleam",
+      "text": "徒形至少 4,000 魂、10 锻。魔纹宝珠。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "魔纹消耗 50 魂、500 经验点，随机获得附魔。精准释放消耗 1,000 魂和 100 经验点。驱魔每花 200 魂，取下一条附魔化作耀魂碎片。$(br2)在其他刀上用超级 SA 切换。刹明一系的魔纹超级 SA 另有用途。",
+      "title": "魔纹与驱魔"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "副手持物，潜行并在精准窗口后释放魔纹。消耗 300 魂与 3 级，随机移走本刀一条附魔，给副手增加一级同种附魔。每累计 10 点赋礼，附魔上限提高一级。$(br2)70 级启用魔纹潮汐，附魔与赋礼提高评级伤害。",
+      "title": "赋礼与魔纹潮汐"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "刹明的超级魔纹会攻击周围目标并消耗 1 锻。无锻且敌人没有附魔装备时，刀会染病。$(br2)病刀在手中可能丢失附魔，离手后依次消耗耀魂、杀敌、锻造和耐久。",
+      "title": "魔纹病"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "开启增幅会感染魔纹病。背包中的附魔等级之和转化为攻击加成。命中可能掠取附魔和经验。掠取越多，关闭时越容易痊愈。$(br2)也可将刀放在刀挂台上，副手持有 V 级或更高附魔的物品，用空白刀魂结晶取出魔纹病。消耗副手物品和 30 级。",
+      "title": "魔纹涌现"
+    }
+  ]
+}

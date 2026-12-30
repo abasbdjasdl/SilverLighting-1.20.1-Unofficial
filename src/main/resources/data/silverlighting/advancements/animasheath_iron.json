@@ -1,0 +1,39 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.animasheath_iron"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.animasheath_iron.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_iron\",ModelName:\"silverlighting:model/minecraft/edge.obj\",TextureName:\"silverlighting:model/minecraft/iron.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:murderous\"}}"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_iron\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:animasheath",
+  "rewards": {
+    "recipes": [
+      "silverlighting:animasheath_edge"
+    ]
+  }
+}

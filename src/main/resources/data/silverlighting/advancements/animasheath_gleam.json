@@ -1,0 +1,34 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.animasheath_gleam"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.animasheath_gleam.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_gleam\",ModelName:\"silverlighting:model/minecraft/gleam.obj\",TextureName:\"silverlighting:model/minecraft/gleam.png\",maxDamage:30,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:spell\"}}"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath_gleam\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:animasheath_gold"
+}

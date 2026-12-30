@@ -1,0 +1,39 @@
+{
+  "name": "耀魂材料喵~",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "slashblade:proudsoul",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "耀魂碎片既能参与合成，也能用于修刀。有附魔的材料先留一份，锻造露台会用到喵。",
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/tiny"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/soul"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:material/ingot"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "slashblade:material/sphere_smelting"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "普通耀魂宝珠放入高炉可炼成刀魂结晶。把刀魂结晶再次放入高炉，可炼成耀偏方三八面魂。$(br2)要留下原来的特殊效果或招式，就不要把记有它们的材料当作普通材料熔掉。",
+      "title": "高炉"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "制作灵鞘银纸与进阶露台时会用到。",
+      "item": "slashblade:proudsoul_trapezohedron"
+    }
+  ]
+}

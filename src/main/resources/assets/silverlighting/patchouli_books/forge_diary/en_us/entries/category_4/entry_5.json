@@ -1,0 +1,16 @@
+{
+  "name": "A heart like silver",
+  "category": "silverlighting:category_4",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.puresilver\",ModelName:\"silverlighting:model/silver/puresilver.obj\",TextureName:\"silverlighting:model/silver/puresilver.png\",maxDamage:120,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:hope\"}}",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Through her soul you see your own eyes. You hesitate to experiment with the only inscription she has left. When the new blade is finished, the first thing you do is rest together."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:puresilver"
+    }
+  ]
+}

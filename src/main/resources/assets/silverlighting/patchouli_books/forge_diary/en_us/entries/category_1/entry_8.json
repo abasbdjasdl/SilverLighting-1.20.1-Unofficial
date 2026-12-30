@@ -1,0 +1,17 @@
+{
+  "name": "The white sheath",
+  "category": "silverlighting:category_1",
+  "icon": "slashblade:slashblade_white",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "With iron as an edge, she could cleave stone. Even steel will one day lose its luster."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "A broken White Sheath can become an unnamed blade. The exact recipe depends on your add-ons.",
+      "item": "slashblade:slashblade"
+    }
+  ]
+}

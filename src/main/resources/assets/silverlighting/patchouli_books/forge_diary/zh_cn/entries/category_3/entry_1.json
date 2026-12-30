@@ -1,0 +1,76 @@
+{
+  "name": "通用剑技",
+  "category": "silverlighting:category_3",
+  "icon": "slashblade:slashblade_white",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "以下图册保留旧时的剑姿。重锋的按键请看每页题注和游戏内的拔刀剑进度。$(br2)默认以使用键出刀，以潜行锁定。空鞘只能用地面连击 A 的前两击造成伤害。",
+      "title": "剑谱的读法"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_3_0.png"
+      ],
+      "text": "上挑。地面潜行、后退并出刀。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_5_0.png"
+      ],
+      "text": "劈斩旧谱。留意敌人被挑起后的落点。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_7_0.png",
+        "silverlighting:textures/diary/technique_1_7_1.png",
+        "silverlighting:textures/diary/technique_1_7_2.png",
+        "silverlighting:textures/diary/technique_1_7_3.png"
+      ],
+      "text": "上挑后按住使用键，跟随目标起跳。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_9_0.png",
+        "silverlighting:textures/diary/technique_1_9_1.png",
+        "silverlighting:textures/diary/technique_1_9_2.png",
+        "silverlighting:textures/diary/technique_1_9_3.png",
+        "silverlighting:textures/diary/technique_1_9_4.png"
+      ],
+      "text": "空中连续三击。第二击后停顿则接另一式。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_11_0.png",
+        "silverlighting:textures/diary/technique_1_11_1.png",
+        "silverlighting:textures/diary/technique_1_11_2.png"
+      ],
+      "text": "收刀。留意纳刀时刻，衔接快速蓄力。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_13_0.png",
+        "silverlighting:textures/diary/technique_1_13_1.png",
+        "silverlighting:textures/diary/technique_1_13_2.png"
+      ],
+      "text": "空坠斩。空中潜行、后退并按使用键。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_1_17_0.png",
+        "silverlighting:textures/diary/technique_1_17_1.png",
+        "silverlighting:textures/diary/technique_1_17_2.png",
+        "silverlighting:textures/diary/technique_1_17_3.png"
+      ],
+      "text": "精准格挡。手持附有荆棘的完好刀，站稳并面向来袭方向，在受击前一瞬潜行。"
+    }
+  ]
+}

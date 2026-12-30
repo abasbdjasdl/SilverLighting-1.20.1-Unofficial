@@ -1,0 +1,23 @@
+{
+  "name": "Blade states",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "slashblade:slashblade_silverbamboo",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Some blades vanish when exhausted. Others break, limiting their attacks and techniques. To keep a Silver Bamboo sheath, reach 100 kills before the break.",
+      "title": "Broken and perfect"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Try naming an enchanted blade at the anvil to awaken it. A seal restricts its arts. The sealed Spirit Sheath can still use Disguise. A shard and 30 levels remove its seal.",
+      "title": "Awakening"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An Inverse Proud Soul leaves a blade fragile. Do not wait for it to break. Use a Bamboo Shard on an anvil to remove the seal and restore the blade.",
+      "title": "Fragility"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath",
+  "render": {
+    "model": "silverlighting:model/silver/sheath.obj",
+    "texture": "silverlighting:model/silver/sheath.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 3355647,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 0.5,
+    "max_damage": 1,
+    "slash_art": "silverlighting:dress",
+    "unbreakable": true
+  },
+  "creativeGroup": "silverlighting:main"
+}

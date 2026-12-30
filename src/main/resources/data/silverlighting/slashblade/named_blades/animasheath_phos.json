@@ -1,0 +1,29 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_phos",
+  "render": {
+    "model": "silverlighting:model/minecraft/phos.obj",
+    "texture": "silverlighting:model/minecraft/phos.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 642815,
+    "color_inverse": false
+  },
+  "properties": {
+    "attack_base": 2.1,
+    "max_damage": 90,
+    "slash_art": "silverlighting:recrystal",
+    "special_effects": [
+      "silverlighting:pseudo_form"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 5
+    }
+  ]
+}

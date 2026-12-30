@@ -1,0 +1,29 @@
+{
+  "item": "silverlighting:animasheath",
+  "name": "silverlighting:animasheath_spite",
+  "render": {
+    "model": "silverlighting:model/minecraft/spite.obj",
+    "texture": "silverlighting:model/minecraft/spite.png",
+    "carry_type": "ninja",
+    "summon_sword_color": 9342598,
+    "color_inverse": true
+  },
+  "properties": {
+    "attack_base": 1.5,
+    "max_damage": 70,
+    "slash_art": "silverlighting:destroy",
+    "special_effects": [
+      "silverlighting:tremor"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "creativeGroup": "silverlighting:main",
+  "enchantments": [
+    {
+      "id": "minecraft:power",
+      "lvl": 5
+    }
+  ]
+}

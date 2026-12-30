@@ -1,0 +1,12 @@
+{
+  "name": "A thousand cranes",
+  "category": "silverlighting:category_4",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.koseki\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Even a grand story needs quiet days. Today nothing worth writing down happened. You decide to remember it anyway."
+    }
+  ]
+}

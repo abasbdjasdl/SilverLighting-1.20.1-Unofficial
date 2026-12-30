@@ -1,0 +1,17 @@
+{
+  "name": "The wooden blade",
+  "category": "silverlighting:category_1",
+  "icon": "slashblade:slashblade_wood",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The edge feels sharper than wood has any right to be. There are nicks in her blade, but she handles as well as ever."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Replace the logs with bamboo and use your wooden blade. Some add-ons move this step to the smithing table.",
+      "item": "slashblade:slashblade_bamboo"
+    }
+  ]
+}

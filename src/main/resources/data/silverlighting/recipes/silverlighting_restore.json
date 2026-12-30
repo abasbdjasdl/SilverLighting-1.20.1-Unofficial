@@ -1,0 +1,31 @@
+{
+  "type": "slashblade:shaped_blade",
+  "category": "equipment",
+  "pattern": [
+    " PB",
+    "PWP",
+    "SP "
+  ],
+  "key": {
+    "P": {
+      "item": "slashblade:proudsoul"
+    },
+    "B": {
+      "item": "minecraft:bamboo"
+    },
+    "W": {
+      "item": "minecraft:wooden_sword"
+    },
+    "S": {
+      "type": "slashblade:blade",
+      "item": "silverlighting:animasheath",
+      "request": {
+        "name": "silverlighting:animasheath"
+      }
+    }
+  },
+  "blade": "silverlighting:silverlighting",
+  "result": {
+    "item": "silverlighting:animasheath"
+  }
+}

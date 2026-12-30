@@ -1,0 +1,34 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.dokkaebisheath"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.dokkaebisheath.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.dokkaebisheath\",ModelName:\"silverlighting:model/silver/dokkaebisheath.obj\",TextureName:\"silverlighting:model/silver/dokkaebisheath.png\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:noutou\"}}"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.dokkaebisheath\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:anticrystal"
+}

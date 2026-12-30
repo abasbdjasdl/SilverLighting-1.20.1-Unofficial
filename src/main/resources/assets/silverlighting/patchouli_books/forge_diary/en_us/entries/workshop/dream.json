@@ -1,0 +1,38 @@
+{
+  "name": "A shard in a dream",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:brokenbamboo",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Fall asleep with a sheath or a Spirit Sheath in your main hand and at least one refine. Each sleep costs one refine and yields one Bamboo Shard.",
+      "item": "silverlighting:brokenbamboo"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use Proud Soul materials on an anvil to refine your sheath. The first spirit blade takes two shards. A shard adds one refine for 2 levels. For 30 levels it also unseals a blade and restores a fragile blade.",
+      "title": "Work before sleep"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:silverlighting",
+      "text": "An empty sheath at bottom left. Shards at top right and center."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:silverlighting_restore",
+      "text": "When a hollow blade breaks, its Spirit Sheath remains. Fit a new blade with bamboo, a wooden sword and Proud Souls."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "The Spirit Sheath starts sealed. Its Disguise art borrows the appearance of the blade in your off hand. Cast with an empty off hand to reset.",
+      "item": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath\",ModelName:\"silverlighting:model/silver/sheath.obj\",TextureName:\"silverlighting:model/silver/sheath.png\",maxDamage:1,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dress\"}}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep a refined Spirit Sheath in the hotbar and hold an intact blade. A frontal hit may consume one refine to guard. A loaded Dokkaebi Sheath in the hotbar pays durability instead, guaranteeing the guard.",
+      "title": "On guard"
+    }
+  ]
+}

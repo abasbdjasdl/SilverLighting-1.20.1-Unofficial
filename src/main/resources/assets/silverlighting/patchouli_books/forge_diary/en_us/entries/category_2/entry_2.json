@@ -1,0 +1,12 @@
+{
+  "name": "Doutanuki",
+  "category": "silverlighting:category_2",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.doutanuki\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "She remembers a twilight at the end of a golden age. Long before you raised the hammer, she had met another smith."
+    }
+  ]
+}

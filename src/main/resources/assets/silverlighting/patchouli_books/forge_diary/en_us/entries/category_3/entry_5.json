@@ -1,0 +1,37 @@
+{
+  "name": "Footwork",
+  "category": "silverlighting:category_3",
+  "icon": "minecraft:feather",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use Special Action while moving to dodge. Sneak and move back in midair, then use Special Action to descend. Jump close to a wall or an enemy for another step.",
+      "title": "Movement"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_5_3_0.png",
+        "silverlighting:textures/diary/technique_5_3_1.png"
+      ],
+      "text": "Dodge while moving."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_5_5_0.png"
+      ],
+      "text": "Lock on and move forward, then use Special Action."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "silverlighting:textures/diary/technique_5_7_0.png",
+        "silverlighting:textures/diary/technique_5_7_1.png",
+        "silverlighting:textures/diary/technique_5_7_2.png"
+      ],
+      "text": "Jump near an enemy in midair."
+    }
+  ]
+}

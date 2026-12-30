@@ -1,0 +1,44 @@
+{
+  "display": {
+    "title": {
+      "translate": "item.silverlighting.animasheath"
+    },
+    "description": {
+      "translate": "advancement.silverlighting.animasheath.desc"
+    },
+    "icon": {
+      "item": "silverlighting:animasheath",
+      "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath\",ModelName:\"silverlighting:model/silver/sheath.obj\",TextureName:\"silverlighting:model/silver/sheath.png\",maxDamage:1,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:dress\"}}"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "silverlighting:animasheath"
+            ],
+            "nbt": "{bladeState:{translationKey:\"item.silverlighting.animasheath\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "silverlighting:silverlighting",
+  "rewards": {
+    "recipes": [
+      "silverlighting:silverlighting_restore",
+      "silverlighting:animasheath_wood",
+      "silverlighting:animasheath_stone",
+      "silverlighting:animasheath_iron",
+      "silverlighting:animasheath_gold",
+      "silverlighting:animasheath_diamond"
+    ]
+  }
+}

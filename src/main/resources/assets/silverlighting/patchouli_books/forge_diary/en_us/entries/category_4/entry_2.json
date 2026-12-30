@@ -1,0 +1,12 @@
+{
+  "name": "Iron and memory",
+  "category": "silverlighting:category_4",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yuzukitukumo\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There is a way to make her stronger. One of the materials lies below the world. For her sake, the journey is worth it."
+    }
+  ]
+}

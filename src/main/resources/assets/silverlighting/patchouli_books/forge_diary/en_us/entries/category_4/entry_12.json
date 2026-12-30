@@ -1,0 +1,12 @@
+{
+  "name": "The old god",
+  "category": "silverlighting:category_4",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yamato\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beyond the dragon lies an ancient broken sword. The technique used to forge her is unmistakably yours. A memory returns, and the story begins again."
+    }
+  ]
+}

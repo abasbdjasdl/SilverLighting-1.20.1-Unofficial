@@ -1,0 +1,23 @@
+{
+  "name": "刀的修复喵~",
+  "category": "silverlighting:tantacat_tutorial",
+  "icon": "minecraft:anvil",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "左边放刀，右边放耀魂材料。查看铁砧输出的锻造数和消耗等级，再决定要用几枚。$(br2)用重锋的普通修理材料时，折断状态要等耐久完全恢复后才会消失。",
+      "title": "铁砧锻造"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "残片可加锻并处理封印和脆弱。要恢复耐久，另用普通耀魂材料。",
+      "item": "silverlighting:brokenbamboo"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "需要同时修复、去诅咒和增加修行时，用$(l:silverlighting:workshop/heart)锻铸者之心$()。",
+      "item": "silverlighting:forgerheart"
+    }
+  ]
+}

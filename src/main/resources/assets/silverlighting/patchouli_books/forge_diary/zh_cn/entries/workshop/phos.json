@@ -1,0 +1,28 @@
+{
+  "name": "仿钻",
+  "category": "silverlighting:workshop",
+  "icon": "silverlighting:animasheath{bladeState:{translationKey:\"item.silverlighting.animasheath_phos\",ModelName:\"silverlighting:model/minecraft/phos.obj\",TextureName:\"silverlighting:model/minecraft/phos.png\",maxDamage:90,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"silverlighting:recrystal\"}}",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_diamond",
+      "text": "钻石露台 · 500 杀、3,500 魂。铁锭附魔耐久。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silverlighting:animasheath_phos",
+      "text": "重结晶宝珠。右下角放仅剩 1 点耐久的钻石剑。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每次将 16 点最大耐久凝结成一颗钻石，最大耐久须高于 16。$(br2)上位仿钻会额外获得 4 点伤害吸收，射出一枚能穿过方块的幻晶刃。它遇敌减速并造成多段穿甲伤害，最多飞行 10 秒。",
+      "title": "重结晶"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用刀击杀可增加最大耐久。每 100 点最大耐久额外增加 1 点攻击。$(br2)$(l)晶刃风暴$()$(br)开启即损失两成最大耐久。召唤时多发两剑，除地面 A1、A2 外的斩击还会放出 2 至 6 道剑气。",
+      "title": "再构之仿躯 · 50 级"
+    }
+  ]
+}

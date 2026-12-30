@@ -1,0 +1,16 @@
+{
+  "name": "Bamboo Light",
+  "category": "silverlighting:category_1",
+  "icon": "slashblade:slashblade_bamboo",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "She will not refuse any request you make of her. Bamboo is stronger than wood. You dream of a body that will endure even longer."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "slashblade:slashblade_silverbamboo"
+    }
+  ]
+}

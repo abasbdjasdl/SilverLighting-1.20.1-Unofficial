@@ -1,0 +1,12 @@
+{
+  "name": "Withered blood",
+  "category": "silverlighting:category_4",
+  "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.sange\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Names can collide and fracture. In the remains of a withered king you find the trace of an old disaster."
+    }
+  ]
+}
