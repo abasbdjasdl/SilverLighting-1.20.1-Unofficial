@@ -4,7 +4,7 @@
 
 ## 依赖
 
-使用 JDK 17 和 Forge 47.3.0。客户端与服务端均需安装[拔刀剑重锋](https://modrinth.com/mod/slashblade-resharped/version/kFO0RCtW)和[帕秋莉手册](https://modrinth.com/mod/patchouli/version/94dtOLgZ)，推荐版本分别为 1.9.68 和 85。JEI 可选。
+使用 JDK 17 和 Forge 47.3.0。客户端与服务端均需安装[拔刀剑重锋](https://modrinth.com/mod/slashblade-resharped/version/kFO0RCtW)（最低 1.9.68，低于 1.10）和[帕秋莉手册](https://modrinth.com/mod/patchouli/version/94dtOLgZ)（推荐 85）。JEI 可选。
 
 要显示刀剑对话，请在客户端安装并启用与 1.12.2 相同的《未尽之事文本资源包》。将原版 ZIP 放入 `resourcepacks`，在资源包界面启用并选择简体中文。原包会提示版本过旧，确认启用即可。也可使用已转换的 1.20.1 版。模组本体不含台词。
 

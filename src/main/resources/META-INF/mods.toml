@@ -27,7 +27,7 @@ side="BOTH"
 [[dependencies.silverlighting]]
 modId="slashblade"
 mandatory=true
-versionRange="[1.9.65,1.10)"
+versionRange="[1.9.68,1.10)"
 ordering="AFTER"
 side="BOTH"
 
