@@ -118,6 +118,37 @@ public final class ClientChecks {
         return false;
     }
 
+    private static void checkIcons(ItemStack stack, WavefrontObject model) {
+        boolean empty = stack.is(SilverLighting.SHEATH.get());
+        var parts = empty || !stack.isDamageableItem() ? List.of("item_blade")
+                : List.of("item_blade", "item_damaged", "item_bladens");
+        for (String part : parts) {
+            String label = stack.getDescriptionId() + "/" + part;
+            var group = model.groupObjects.stream().filter(g -> part.equals(g.name)).findFirst()
+                    .orElseThrow(() -> new AssertionError("Missing icon " + label));
+            int corners = 0;
+            boolean foreground = false;
+            boolean curved = false;
+            for (var face : group.faces) for (var v : face.vertices) {
+                // Resharped draws a fixed durability diamond behind the foreground mesh.
+                if (!empty && v.z <= 4.01f) {
+                    if (Math.abs(v.x - 70.71f) < .01f && Math.abs(v.y) < .01f) corners |= 1;
+                    if (Math.abs(v.x + 70.71f) < .01f && Math.abs(v.y) < .01f) corners |= 2;
+                    if (Math.abs(v.y - 70.71f) < .01f && Math.abs(v.x) < .01f) corners |= 4;
+                    if (Math.abs(v.y + 70.71f) < .01f && Math.abs(v.x) < .01f) corners |= 8;
+                    continue;
+                }
+                if (v.z <= 5.1f || Math.max(Math.abs(v.x), Math.abs(v.y)) > 68) {
+                    throw new AssertionError("Icon intersects the rim or adjacent slot " + label);
+                }
+                foreground = true;
+                // The empty sheath bows toward the bottom right, away from the upper left grip.
+                if (Math.abs(v.x + v.y) < 20 && v.x - v.y > 24) curved = true;
+            }
+            if (!foreground || (empty ? !curved : corners != 15)) throw new AssertionError("Misaligned icon " + label);
+        }
+    }
+
     private ClientChecks() {}
 
     private static void capture(Minecraft client, String name) {
@@ -169,10 +200,10 @@ public final class ClientChecks {
                         var state = stack.getCapability(ItemSlashBlade.BLADESTATE).orElseThrow(AssertionError::new);
                         var model = new WavefrontObject(state.getModel().orElseThrow());
                         if (model.groupObjects.stream().noneMatch(g -> "blade".equals(g.name) && !g.faces.isEmpty())
-                                || model.groupObjects.stream().noneMatch(g -> "item_blade".equals(g.name) && !g.faces.isEmpty())
                                 || mc.getResourceManager().getResource(state.getTexture().orElseThrow()).isEmpty()) {
                             throw new AssertionError("Missing blade mesh or texture " + stack.getDescriptionId());
                         }
+                        checkIcons(stack, model);
                         System.out.println("[SL-CLIENT] blade " + stack.getHoverName().getString() + " " + model.groupObjects.size());
                     }
                     STACKS.add(new ItemStack(SilverLighting.SHARD.get()));
