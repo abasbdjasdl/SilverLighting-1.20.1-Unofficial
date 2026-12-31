@@ -6,23 +6,23 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Most blades need enchantments. Hold the use key and release at the charge cue for a Just Art or later for a normal art. SilverLighting’s Devour and Dispel remain available without enchantments.",
+      "text": "Most blades need enchantments. Hold the use key and release at the charge cue for a Just Art or later for a normal art.",
       "title": "Slash Arts"
     },
     {
       "type": "patchouli:text",
-      "text": "Use a fully repaired, bewitched blade with at least 1,000 kills. Stand still on the ground and hold Special Action for about one second. Super Arts spend durability. Pure Silver switches between its two arts.",
+      "text": "Use a fully repaired, bewitched blade with at least 1,000 kills. Stand still on the ground and hold Special Action for about one second. Super Arts spend durability.",
       "title": "Super Arts"
     },
     {
       "type": "patchouli:text",
-      "text": "The number next to an effect usually tells you the experience level needed. Spellblight drains a blade even at low levels. Boosts have their own key. See $(l:silverlighting:workshop/rodai)Five paths$().",
+      "text": "The number next to an effect usually tells you the experience level needed.",
       "title": "Special effects"
     },
     {
       "type": "patchouli:text",
-      "text": "If your spirit blades would drop on death, they reappear near you after respawning. Pick them up. With Keep Inventory they remain in your inventory. A server can disable this ability.",
-      "title": "Unswerving"
+      "text": "Use the Boost key for your main hand. Sneak and press it for your offhand.",
+      "title": "Boost"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "text": "Use Proud Souls for repairs and crafting. Keep some enchanted materials for the Rodai routes.",
+      "text": "Use Proud Souls for repairs and crafting.",
       "item": "slashblade:proudsoul"
     },
     {
@@ -27,13 +27,8 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Blast a plain sphere into a crystal, then a crystal into a Trapezohedron. Save your inscribed materials for the stand. Smelting can erase their inscriptions.",
+      "text": "Blast a plain sphere into a crystal, then a crystal into a Trapezohedron.",
       "title": "Blast furnace"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "text": "Needed for Spirit Sheath “Silver Bamboo” and higher Rodai.",
-      "item": "slashblade:proudsoul_trapezohedron"
     }
   ]
 }

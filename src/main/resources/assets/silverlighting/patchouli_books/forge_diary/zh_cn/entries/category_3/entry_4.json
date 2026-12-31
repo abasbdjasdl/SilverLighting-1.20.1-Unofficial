@@ -6,8 +6,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "使用有力量附魔的妖刀，准备足够的耀魂值。在控制设置里查找幻影剑的按键。$(br2)下方保留旧谱图例，其中幻影飞刀与威吓式仅作为旧招记录。",
-      "title": "召唤条件"
+      "text": "妖刀有力量附魔时，按下幻影剑按键。",
+      "title": "幻影剑"
     },
     {
       "type": "patchouli:image",
@@ -15,14 +15,14 @@
         "silverlighting:textures/diary/technique_4_3_0.png",
         "silverlighting:textures/diary/technique_4_3_1.png"
       ],
-      "text": "轻按召唤键，射出幻影剑。"
+      "text": "幻影剑"
     },
     {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_4_5_0.png"
       ],
-      "text": "旧谱 · 幻影飞刀。"
+      "text": "幻影飞刀"
     },
     {
       "type": "patchouli:image",
@@ -61,7 +61,7 @@
         "silverlighting:textures/diary/technique_4_15_0.png",
         "silverlighting:textures/diary/technique_4_15_1.png"
       ],
-      "text": "旧谱 · 威吓幻影剑。"
+      "text": "威吓幻影剑"
     }
   ]
 }

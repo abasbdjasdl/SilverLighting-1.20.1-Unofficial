@@ -6,9 +6,9 @@ issueTrackerURL="https://github.com/abasbdjasdl/SilverLighting-1.20.1-Unofficial
 [[mods]]
 modId="silverlighting"
 version="${file.jarVersion}"
-displayName="未尽之事 · SilverLighting (Unofficial)"
+displayName="未尽之事"
 authors="tantacat & fliveghost, abasbdjasdl"
-description='''未尽之事 1.12.2-2.0.3 的非官方重锋移植。以银纸竹光的空鞘为起点，重铸灵鞘与灵域刀。'''
+description='''未尽之事 1.12.2-2.0.3 的非官方重锋移植。'''
 
 [[dependencies.silverlighting]]
 modId="forge"

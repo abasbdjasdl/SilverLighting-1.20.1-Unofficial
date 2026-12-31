@@ -38,8 +38,13 @@
     },
     {
       "type": "patchouli:spotlight",
-      "text": "用两根竹子，按木偶的形状再做一把。若安装了修改锻造方式的附属，请以当前配方为准。",
+      "text": "木偶与两根竹子合成竹光。",
       "item": "slashblade:slashblade_bamboo"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "slashblade:slashblade_white",
+      "text": "木偶与两枚耀魂铁锭、一枚金锭合成白鞘。"
     }
   ]
 }

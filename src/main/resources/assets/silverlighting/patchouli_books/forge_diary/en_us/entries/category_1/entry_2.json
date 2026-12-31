@@ -10,8 +10,13 @@
     },
     {
       "type": "patchouli:spotlight",
-      "text": "Replace the logs with bamboo and use your wooden blade. Some add-ons move this step to the smithing table.",
+      "text": "Craft Bamboo Light with the Wooden Blade and two bamboo.",
       "item": "slashblade:slashblade_bamboo"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "slashblade:slashblade_white",
+      "text": "Craft White Sheath with the Wooden Blade, two Proud Soul Ingots and one gold ingot."
     }
   ]
 }

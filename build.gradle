@@ -25,12 +25,19 @@ minecraft {
 
 repositories {
     maven {
+        url = 'https://maven.blamejared.com'
+        content { includeGroup 'mezz.jei' }
+    }
+    maven {
         url = 'https://api.modrinth.com/maven'
         content { includeGroup 'maven.modrinth' }
     }
 }
 
 dependencies {
+    def jeiApi = 'mezz.jei:jei-1.20.1-common-api:15.20.0.129'
+    compileOnly jeiApi
+    testCompileOnly jeiApi
     minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
     implementation fg.deobf('maven.modrinth:slashblade-resharped:kFO0RCtW')
     implementation fg.deobf('maven.modrinth:patchouli:94dtOLgZ')

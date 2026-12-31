@@ -5,11 +5,6 @@
   "sortnum": 1,
   "pages": [
     {
-      "type": "patchouli:text",
-      "text": "These plates show classic sword forms. Follow the captions and the Resharped advancements for current inputs. Use the item to attack and sneak to lock on. Only ground A1 and A2 deal damage with an empty sheath.",
-      "title": "Reading the plates"
-    },
-    {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_1_3_0.png"
@@ -21,7 +16,7 @@
       "images": [
         "silverlighting:textures/diary/technique_1_5_0.png"
       ],
-      "text": "Classic cleave · Watch where the target lands."
+      "text": "Cleave"
     },
     {
       "type": "patchouli:image",
@@ -51,7 +46,7 @@
         "silverlighting:textures/diary/technique_1_11_1.png",
         "silverlighting:textures/diary/technique_1_11_2.png"
       ],
-      "text": "Sheathing · Time the next attack for a quick charge."
+      "text": "Stop attacking after a slash and wait until the blade is sheathed."
     },
     {
       "type": "patchouli:image",

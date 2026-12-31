@@ -6,25 +6,17 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "先做一把木剑，准备两块原木。把木剑斜放在工作台的左下角，沿对角线往右上摆好原木。$(br2)挥刀的节奏可以在拔刀剑的进度页查看喵。",
-      "title": "第一把刀"
+      "text": "拔刀剑的起步自然是制作第一把拔刀剑喵~！$(br2)同时会讲解制作第一把拔刀剑以后可能会遇到的情况喵~！"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "minecraft:wooden_sword"
+      "recipe": "minecraft:wooden_sword",
+      "text": "在工作台里面这样摆就能做出木剑了喵~！"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "slashblade:slashblade_wood"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "木偶、竹光、银纸竹光，这是最先要记住的三个名字。竹光的制作会随附属改变。$(br2)银纸到手后，去看$(l:silverlighting:workshop/first)从银纸到空鞘$()。",
-      "title": "竹光到银纸"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "slashblade:slashblade_silverbamboo"
+      "recipe": "slashblade:slashblade_wood",
+      "text": "准备工作完成了喵~！$(br2)制作第一把拔刀剑吧喵~！"
     }
   ]
 }

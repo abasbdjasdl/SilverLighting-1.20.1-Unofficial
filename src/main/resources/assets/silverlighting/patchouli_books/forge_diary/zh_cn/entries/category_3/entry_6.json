@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "text": "将刀放在刀挂台上，用材料敲击。动手前看清材料带的词条，普通结晶和记录了特效的结晶用途不同。",
+      "text": "将刀放在刀挂台上，用耀魂材料敲击。",
       "item": "slashblade:bladestand_1"
     },
     {
@@ -14,7 +14,7 @@
       "images": [
         "silverlighting:textures/diary/technique_6_5_0.png"
       ],
-      "text": "旧谱 · 刻印。"
+      "text": "使用印魂碎片附魔成功"
     },
     {
       "type": "patchouli:text",
@@ -23,7 +23,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "使用空白刀魂结晶尝试取出 SE。有的特效需要额外材料。带有特效的结晶能将它交给另一把刀。$(br2)要取出魔纹病，请查看$(l:silverlighting:workshop/gleam)刹明$()。",
+      "text": "刀魂结晶还有着更有趣的用法。$(br2)刀魂结晶可以$(l)复制$()一些刀剑所拥有的技巧，并将其传授给其他的刀剑。$(br2)但是，有些技巧无法复刻，而有些技巧则具有唯一性，一旦被复刻，那么其原本的刀剑也会遗忘这份技巧。",
+      "title": "技术载体"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使用空白刀魂结晶取出 SE。带有特效的结晶能将它交给另一把刀。",
       "title": "取出特效"
     }
   ]

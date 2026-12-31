@@ -1,6 +1,6 @@
 {
   "name": "千锋之拥",
-  "description": "曾经刻下的刀铭，走过的异乡，以及她没有选择的路。这里收录的是旧日见闻与传说。",
+  "description": "刻在她身上的，是你的痕迹。",
   "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yamato\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
   "sortnum": 4
 }

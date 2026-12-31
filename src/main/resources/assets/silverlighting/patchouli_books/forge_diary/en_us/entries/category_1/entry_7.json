@@ -9,10 +9,6 @@
       "text": "Each sword you place in the sheath becomes another expression of her will. Wood is familiar. Stone is heavy. Iron cuts without hesitation. Gold holds a spell. For a moment you believe diamond will never break."
     },
     {
-      "type": "patchouli:text",
-      "text": "See $(l:silverlighting:workshop/rodai)Five paths$() for training requirements."
-    },
-    {
       "type": "patchouli:crafting",
       "recipe": "silverlighting:animasheath_wood"
     },

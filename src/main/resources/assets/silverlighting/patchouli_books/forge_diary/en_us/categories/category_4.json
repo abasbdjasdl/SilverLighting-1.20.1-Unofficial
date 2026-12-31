@@ -1,6 +1,6 @@
 {
   "name": "A thousand edges",
-  "description": "Names, legends and alternate paths from the smith’s archive.",
+  "description": "The mark you leave on her is her name.",
   "icon": "slashblade:slashblade{bladeState:{translationKey:\"item.slashblade.yamato\",maxDamage:40,currentCombo:\"slashblade:none\",ComboRoot:\"slashblade:standby\",SpecialAttackType:\"slashblade:judgement_cut\"}}",
   "sortnum": 4
 }

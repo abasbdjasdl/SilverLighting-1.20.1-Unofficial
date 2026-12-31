@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Make a wooden sword and gather two logs. Start in the lower left and place the logs along the diagonal. The SlashBlade advancement tab lists the current combos.",
+      "text": "Craft a wooden sword and gather two logs.",
       "title": "The first blade"
     },
     {
@@ -16,15 +16,6 @@
     {
       "type": "patchouli:crafting",
       "recipe": "slashblade:slashblade_wood"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Start with a Wooden Blade, upgrade it to Bamboo Light, then craft Silver Bamboo. Some add-ons change the bamboo recipe. Next read $(l:silverlighting:workshop/first)An empty sheath$().",
-      "title": "Silver Bamboo"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "slashblade:slashblade_silverbamboo"
     }
   ]
 }

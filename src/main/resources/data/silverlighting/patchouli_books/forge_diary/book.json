@@ -1,7 +1,6 @@
 {
   "name": "silverlighting.patchouli.forge_diary.title",
   "landing_text": "silverlighting.patchouli.forge_diary.landing_text",
-  "subtitle": "silverlighting.patchouli.forge_diary.subtitle",
   "use_resource_pack": true,
   "show_progress": false,
   "version": 0,

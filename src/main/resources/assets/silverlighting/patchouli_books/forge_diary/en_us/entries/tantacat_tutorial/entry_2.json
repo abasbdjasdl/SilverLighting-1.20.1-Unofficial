@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Kills record victories. Proud Souls power skills and recipes. Refines come from the anvil. A recipe checks each requirement separately. Spare souls do not make up for missing kills.",
+      "text": "Kills record victories. Proud Souls power skills and recipes. Refines come from the anvil.",
       "title": "Training"
     },
     {
       "type": "patchouli:text",
-      "text": "A single item type can contain different named blades. Renaming it on an anvil changes the label. It does not turn an empty sheath into a Spirit Sheath.",
+      "text": "A single item type can contain different named blades. Renaming it on an anvil changes the label.",
       "title": "Identity"
     },
     {

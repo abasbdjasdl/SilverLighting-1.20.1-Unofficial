@@ -6,34 +6,33 @@
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "text": "耀魂碎片既能参与合成，也能用于修刀。有附魔的材料先留一份，锻造露台会用到喵。",
+      "text": "耀魂碎片是最基础的耀魂材料喵~",
       "item": "slashblade:proudsoul"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "slashblade:material/tiny"
+      "recipe": "slashblade:material/tiny",
+      "text": "耀魂碎片可以分解为破碎的耀魂喵~"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "slashblade:material/soul"
+      "recipe": "slashblade:material/soul",
+      "text": "破碎的耀魂也可以合成回耀魂碎片喵~"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "slashblade:material/ingot"
+      "recipe": "slashblade:material/ingot",
+      "text": "将耀魂碎片与铁锭结合可以得到耀魂铁锭喵~"
     },
     {
       "type": "patchouli:smelting",
-      "recipe": "slashblade:material/sphere_smelting"
+      "recipe": "slashblade:material/sphere_smelting",
+      "text": "将耀魂铁锭放入熔炉熔炼可以得到耀魂宝珠喵~"
     },
     {
       "type": "patchouli:text",
-      "text": "普通耀魂宝珠放入高炉可炼成刀魂结晶。把刀魂结晶再次放入高炉，可炼成耀偏方三八面魂。$(br2)要留下原来的特殊效果或招式，就不要把记有它们的材料当作普通材料熔掉。",
+      "text": "普通耀魂宝珠放入高炉可炼成刀魂结晶。把刀魂结晶再次放入高炉，可炼成耀偏方三八面魂。",
       "title": "高炉"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "text": "制作灵鞘银纸与进阶露台时会用到。",
-      "item": "slashblade:proudsoul_trapezohedron"
     }
   ]
 }

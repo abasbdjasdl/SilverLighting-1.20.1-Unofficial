@@ -10,7 +10,8 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "slashblade:rodai_wooden"
+      "recipe": "slashblade:rodai_wooden",
+      "text": "Break Silver Bamboo after 100 kills. Its sheath can replace it in recipes if the other requirements are met."
     },
     {
       "type": "patchouli:crafting",
@@ -27,11 +28,6 @@
     {
       "type": "patchouli:crafting",
       "recipe": "slashblade:rodai_diamond"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Use a sheath with 100 kills in these Rodai recipes. For the next part of her story, read $(l:silverlighting:workshop/dream)A shard in a dream$().",
-      "title": "The next step"
     }
   ]
 }

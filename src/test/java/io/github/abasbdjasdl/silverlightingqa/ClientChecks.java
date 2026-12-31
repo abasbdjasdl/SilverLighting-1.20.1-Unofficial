@@ -11,6 +11,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -18,6 +19,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.ModList;
 import vazkii.patchouli.api.PatchouliAPI;
 import vazkii.patchouli.client.book.gui.GuiBookEntry;
 import vazkii.patchouli.common.book.BookRegistry;
@@ -39,6 +41,7 @@ public final class ClientChecks {
     private static boolean hidden;
     private static final int[] SLOTS = {-1, 0, 4, 5, 6, 7, 8};
     private static int keyStep;
+    private static int jeiFrame;
     private static long nextInput;
 
     private static void swapHands(Minecraft mc) {
@@ -177,7 +180,7 @@ public final class ClientChecks {
             }
             return;
         }
-        if (frame == 0 && keyStep == 0) {
+        if (frame == 0 && keyStep == 0 && jeiFrame == 0) {
             if (mc.screen != null) return;
             mc.player.getInventory().selected = 0;
             if (!mc.player.getMainHandItem().getDescriptionId().equals("item.silverlighting.puresilver")) return;
@@ -185,6 +188,18 @@ public final class ClientChecks {
         mc.getToasts().clear();
         mc.gui.getChat().clearMessages(false);
         try {
+            if (jeiFrame < 12 && ModList.get().isLoaded("jei")) {
+                if (++jeiFrame == 1) {
+                    mc.setScreen(new InventoryScreen(mc.player));
+                    JeiChecks.inspect(mc);
+                }
+                if (jeiFrame == 12) {
+                    capture(mc, "jei");
+                    mc.setScreen(null);
+                    nextInput = mc.level.getGameTime() + 15;
+                }
+                return;
+            }
             if (!checkKeys(mc)) return;
             frame++;
             switch (frame) {
@@ -277,7 +292,7 @@ public final class ClientChecks {
                     var contents = book.getContents();
                     if (contents.isErrored()) throw contents.getException();
                     System.out.println("[SL-CLIENT] categories " + contents.categories.size() + " entries " + contents.entries.size());
-                    if (contents.categories.size() != 6 || contents.entries.size() != 47) throw new AssertionError("Book count");
+                    if (contents.categories.size() != 5 || contents.entries.size() != 36) throw new AssertionError("Book count");
                     for (var entry : contents.entries.values()) {
                         for (int i = 0; i < entry.getPages().size(); i += 2) {
                             int index = i;
@@ -291,11 +306,11 @@ public final class ClientChecks {
                 }
                 case 255 -> {
                     capture(mc, "book");
-                    PatchouliAPI.get().openBookEntry(BOOK, id("workshop/first"), 0);
+                    PatchouliAPI.get().openBookEntry(BOOK, id("category_1/entry_5"), 0);
                 }
                 case 275 -> {
                     capture(mc, "book-start");
-                    PatchouliAPI.get().openBookEntry(BOOK, id("workshop/drape"), 0);
+                    PatchouliAPI.get().openBookEntry(BOOK, id("category_1/entry_6"), 2);
                 }
                 case 295 -> {
                     capture(mc, "book-recipe");

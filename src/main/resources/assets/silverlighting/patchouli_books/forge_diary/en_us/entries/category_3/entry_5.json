@@ -5,11 +5,6 @@
   "sortnum": 5,
   "pages": [
     {
-      "type": "patchouli:text",
-      "text": "Use Special Action while moving to dodge. Sneak and move back in midair, then use Special Action to descend. Jump close to a wall or an enemy for another step.",
-      "title": "Movement"
-    },
-    {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_5_3_0.png",

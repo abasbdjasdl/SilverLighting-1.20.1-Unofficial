@@ -5,11 +5,6 @@
   "sortnum": 3,
   "pages": [
     {
-      "type": "patchouli:text",
-      "text": "The old plates record alternating blades. Available combos depend on the blade in Resharped. When holding two boost blades, sneak while pressing the boost key to control the off hand.",
-      "title": "Paired forms"
-    },
-    {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_3_3_0.png",
@@ -21,7 +16,7 @@
         "silverlighting:textures/diary/technique_3_3_6.png",
         "silverlighting:textures/diary/technique_3_3_7.png"
       ],
-      "text": "Classic sequence · successive paired cuts."
+      "text": "Dual Slash / Slaughter"
     },
     {
       "type": "patchouli:image",
@@ -29,7 +24,7 @@
         "silverlighting:textures/diary/technique_3_5_0.png",
         "silverlighting:textures/diary/technique_3_5_1.png"
       ],
-      "text": "Classic sequence · crossing strikes."
+      "text": "Piercing Slash"
     }
   ]
 }

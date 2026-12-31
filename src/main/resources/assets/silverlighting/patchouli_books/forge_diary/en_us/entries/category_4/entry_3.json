@@ -7,10 +7,6 @@
     {
       "type": "patchouli:text",
       "text": "In a distant forest a serpent dreams of swallowing the stars. What survives the fires of the forge is a blade with a memory of its hunger."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)A tale from the archive$()$(br2)This story takes place in the Twilight Forest. You can read it without installing that mod."
     }
   ]
 }

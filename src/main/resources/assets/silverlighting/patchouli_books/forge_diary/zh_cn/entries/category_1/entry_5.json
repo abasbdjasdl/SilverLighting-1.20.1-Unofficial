@@ -25,7 +25,8 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "slashblade:rodai_wooden"
+      "recipe": "slashblade:rodai_wooden",
+      "text": "银纸竹光达到百杀后折断，留下的鞘可以代替配方中的银纸竹光。杀敌数等条件照旧。"
     },
     {
       "type": "patchouli:crafting",
@@ -42,11 +43,6 @@
     {
       "type": "patchouli:crafting",
       "recipe": "slashblade:rodai_diamond"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "以上露台配方的银纸位都可以换成至少百杀的鞘。$(br2)想沿着她的故事继续走下去，请读$(l:silverlighting:workshop/dream)梦中的竹片$()。",
-      "title": "鞘与刀"
     }
   ]
 }

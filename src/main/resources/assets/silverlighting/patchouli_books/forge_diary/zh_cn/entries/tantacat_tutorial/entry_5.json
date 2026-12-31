@@ -6,18 +6,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "左边放刀，右边放耀魂材料。查看铁砧输出的锻造数和消耗等级，再决定要用几枚。$(br2)用重锋的普通修理材料时，折断状态要等耐久完全恢复后才会消失。",
-      "title": "铁砧锻造"
+      "text": "如果你的刀耐久耗尽了,你的刀会面临三种可能的结局:消失,变成鞘,断刀喵~$(br2)那么,如何补充刀的耐久就是一个值得讨论的话题了喵~"
     },
     {
-      "type": "patchouli:spotlight",
-      "text": "残片可加锻并处理封印和脆弱。要恢复耐久，另用普通耀魂材料。",
-      "item": "silverlighting:brokenbamboo"
-    },
-    {
-      "type": "patchouli:spotlight",
-      "text": "需要同时修复、去诅咒和增加修行时，用$(l:silverlighting:workshop/heart)锻铸者之心$()。",
-      "item": "silverlighting:forgerheart"
+      "type": "patchouli:text",
+      "text": "将任意刀置于铁砧合成界面的左槽,将任意耀魂材料置于右槽,能消耗经验和耀魂材料给刀恢复耐久喵~",
+      "title": "锻造修复"
     }
   ]
 }

@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "You feel the cracks in the blade as if they were your own. Leave a bewitched blade unselected and it may take experience to mend itself."
+      "text": "You feel the cracks in the blade as if they were your own. Leave a bewitched blade unselected and it may use hunger and experience to mend itself."
     },
     {
       "type": "patchouli:text",
-      "text": "Resharped’s Soul Eater threshold is 10,000 souls. Repair costs depend on your server settings. For an immediate repair, use an anvil.",
-      "title": "Repair"
+      "text": "At 10,000 Proud Souls, gaining souls from a kill also repairs the blade.",
+      "title": "Soul Eater"
     }
   ]
 }

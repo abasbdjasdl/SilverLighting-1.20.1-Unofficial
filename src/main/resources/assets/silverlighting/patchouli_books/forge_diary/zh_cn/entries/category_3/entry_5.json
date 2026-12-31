@@ -5,24 +5,19 @@
   "sortnum": 5,
   "pages": [
     {
-      "type": "patchouli:text",
-      "text": "移动中使用特殊行动键闪避。在空中潜行、后退并按特殊行动键，可迅速落地。$(br2)借墙或敌人跳起时，先靠近，再按跳跃键。",
-      "title": "特殊行动"
-    },
-    {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_5_3_0.png",
         "silverlighting:textures/diary/technique_5_3_1.png"
       ],
-      "text": "移动中使用特殊行动。"
+      "text": "按住方向键时按下特殊行动键。"
     },
     {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_5_5_0.png"
       ],
-      "text": "锁定并前进，使用特殊行动接近敌人。"
+      "text": "按住前进和锁定时按下特殊行动键。"
     },
     {
       "type": "patchouli:image",
@@ -31,7 +26,7 @@
         "silverlighting:textures/diary/technique_5_7_1.png",
         "silverlighting:textures/diary/technique_5_7_2.png"
       ],
-      "text": "在空中靠近敌人时跳跃。"
+      "text": "跳起后贴近墙壁/生物时按下跳跃。"
     }
   ]
 }

@@ -6,8 +6,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Use a bewitched blade with Power and enough souls. Check Controls for the summon key. The flying blade and taunt plates are historical forms.",
-      "title": "Summoning"
+      "text": "Press Summon with a bewitched blade enchanted with Power.",
+      "title": "Summoned Sword"
     },
     {
       "type": "patchouli:image",
@@ -15,14 +15,14 @@
         "silverlighting:textures/diary/technique_4_3_0.png",
         "silverlighting:textures/diary/technique_4_3_1.png"
       ],
-      "text": "Tap Summon to fire a sword."
+      "text": "Summoned Sword"
     },
     {
       "type": "patchouli:image",
       "images": [
         "silverlighting:textures/diary/technique_4_5_0.png"
       ],
-      "text": "Archive · Flying Blade."
+      "text": "Flying Blade"
     },
     {
       "type": "patchouli:image",
@@ -61,7 +61,7 @@
         "silverlighting:textures/diary/technique_4_15_0.png",
         "silverlighting:textures/diary/technique_4_15_1.png"
       ],
-      "text": "Archive · Super Taunt."
+      "text": "Super Taunt"
     }
   ]
 }
