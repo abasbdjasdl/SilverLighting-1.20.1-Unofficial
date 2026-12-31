@@ -7,63 +7,63 @@
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_3_0.png"
+        "silverlighting:textures/diary/technique_1_3_0.jpg"
       ],
       "text": "Upper Slash · Sneak, move backward and attack on the ground."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_5_0.png"
+        "silverlighting:textures/diary/technique_1_5_0.jpg"
       ],
       "text": "Cleave"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_7_0.png",
-        "silverlighting:textures/diary/technique_1_7_1.png",
-        "silverlighting:textures/diary/technique_1_7_2.png",
-        "silverlighting:textures/diary/technique_1_7_3.png"
+        "silverlighting:textures/diary/technique_1_7_0.jpg",
+        "silverlighting:textures/diary/technique_1_7_1.jpg",
+        "silverlighting:textures/diary/technique_1_7_2.jpg",
+        "silverlighting:textures/diary/technique_1_7_3.jpg"
       ],
       "text": "Hold the use key after Upper Slash to jump."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_9_0.png",
-        "silverlighting:textures/diary/technique_1_9_1.png",
-        "silverlighting:textures/diary/technique_1_9_2.png",
-        "silverlighting:textures/diary/technique_1_9_3.png",
-        "silverlighting:textures/diary/technique_1_9_4.png"
+        "silverlighting:textures/diary/technique_1_9_0.jpg",
+        "silverlighting:textures/diary/technique_1_9_1.jpg",
+        "silverlighting:textures/diary/technique_1_9_2.jpg",
+        "silverlighting:textures/diary/technique_1_9_3.jpg",
+        "silverlighting:textures/diary/technique_1_9_4.jpg"
       ],
       "text": "Strike three times in the air. Pause after the second for the other route."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_11_0.png",
-        "silverlighting:textures/diary/technique_1_11_1.png",
-        "silverlighting:textures/diary/technique_1_11_2.png"
+        "silverlighting:textures/diary/technique_1_11_0.jpg",
+        "silverlighting:textures/diary/technique_1_11_1.jpg",
+        "silverlighting:textures/diary/technique_1_11_2.jpg"
       ],
       "text": "Stop attacking after a slash and wait until the blade is sheathed."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_13_0.png",
-        "silverlighting:textures/diary/technique_1_13_1.png",
-        "silverlighting:textures/diary/technique_1_13_2.png"
+        "silverlighting:textures/diary/technique_1_13_0.jpg",
+        "silverlighting:textures/diary/technique_1_13_1.jpg",
+        "silverlighting:textures/diary/technique_1_13_2.jpg"
       ],
       "text": "Aerial Cleave · Sneak, move back and attack in midair."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_17_0.png",
-        "silverlighting:textures/diary/technique_1_17_1.png",
-        "silverlighting:textures/diary/technique_1_17_2.png",
-        "silverlighting:textures/diary/technique_1_17_3.png"
+        "silverlighting:textures/diary/technique_1_17_0.jpg",
+        "silverlighting:textures/diary/technique_1_17_1.jpg",
+        "silverlighting:textures/diary/technique_1_17_2.jpg",
+        "silverlighting:textures/diary/technique_1_17_3.jpg"
       ],
       "text": "Just Guard · Stand still with an intact blade enchanted with Thorns. Face the attack and sneak just before impact."
     }

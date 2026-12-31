@@ -7,24 +7,24 @@
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_5_3_0.png",
-        "silverlighting:textures/diary/technique_5_3_1.png"
+        "silverlighting:textures/diary/technique_5_3_0.jpg",
+        "silverlighting:textures/diary/technique_5_3_1.jpg"
       ],
       "text": "Dodge while moving."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_5_5_0.png"
+        "silverlighting:textures/diary/technique_5_5_0.jpg"
       ],
       "text": "Lock on and move forward, then use Special Action."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_5_7_0.png",
-        "silverlighting:textures/diary/technique_5_7_1.png",
-        "silverlighting:textures/diary/technique_5_7_2.png"
+        "silverlighting:textures/diary/technique_5_7_0.jpg",
+        "silverlighting:textures/diary/technique_5_7_1.jpg",
+        "silverlighting:textures/diary/technique_5_7_2.jpg"
       ],
       "text": "Jump near an enemy in midair."
     }

@@ -12,6 +12,7 @@ import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.minecraft.client.renderer.texture.MissingTextureAtlasSprite;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -299,6 +300,15 @@ public final class ClientChecks {
                     if (contents.isErrored()) throw contents.getException();
                     System.out.println("[SL-CLIENT] categories " + contents.categories.size() + " entries " + contents.entries.size());
                     if (contents.categories.size() != 5 || contents.entries.size() != 36) throw new AssertionError("Book count");
+                    var images = mc.getResourceManager().listResources("textures/diary",
+                            key -> key.getNamespace().equals("silverlighting") && key.getPath().endsWith(".jpg"));
+                    if (images.size() != 59) throw new AssertionError("Diary image count " + images.size());
+                    for (var image : images.keySet()) {
+                        if (mc.getTextureManager().getTexture(image) == MissingTextureAtlasSprite.getTexture()) {
+                            throw new AssertionError("Missing diary image " + image);
+                        }
+                    }
+                    System.out.println("[SL-CLIENT] loaded diary images=" + images.size());
                     for (var entry : contents.entries.values()) {
                         for (int i = 0; i < entry.getPages().size(); i += 2) {
                             int index = i;

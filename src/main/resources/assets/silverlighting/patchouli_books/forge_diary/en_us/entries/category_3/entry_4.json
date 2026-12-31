@@ -12,54 +12,54 @@
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_3_0.png",
-        "silverlighting:textures/diary/technique_4_3_1.png"
+        "silverlighting:textures/diary/technique_4_3_0.jpg",
+        "silverlighting:textures/diary/technique_4_3_1.jpg"
       ],
       "text": "Summoned Sword"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_5_0.png"
+        "silverlighting:textures/diary/technique_4_5_0.jpg"
       ],
       "text": "Flying Blade"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_7_0.png"
+        "silverlighting:textures/diary/technique_4_7_0.jpg"
       ],
       "text": "Hold Summon for Spiral Swords."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_9_0.png",
-        "silverlighting:textures/diary/technique_4_9_1.png"
+        "silverlighting:textures/diary/technique_4_9_0.jpg",
+        "silverlighting:textures/diary/technique_4_9_1.jpg"
       ],
       "text": "Lock on and move forward. Hold and release Summon."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_11_0.png",
-        "silverlighting:textures/diary/technique_4_11_1.png"
+        "silverlighting:textures/diary/technique_4_11_0.jpg",
+        "silverlighting:textures/diary/technique_4_11_1.jpg"
       ],
       "text": "Lock on and move back. Hold Summon."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_13_0.png",
-        "silverlighting:textures/diary/technique_4_13_1.png"
+        "silverlighting:textures/diary/technique_4_13_0.jpg",
+        "silverlighting:textures/diary/technique_4_13_1.jpg"
       ],
       "text": "Lock on, move back then forward and hold Summon."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_4_15_0.png",
-        "silverlighting:textures/diary/technique_4_15_1.png"
+        "silverlighting:textures/diary/technique_4_15_0.jpg",
+        "silverlighting:textures/diary/technique_4_15_1.jpg"
       ],
       "text": "Super Taunt"
     }

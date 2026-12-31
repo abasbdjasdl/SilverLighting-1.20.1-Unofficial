@@ -7,63 +7,63 @@
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_3_0.png"
+        "silverlighting:textures/diary/technique_1_3_0.jpg"
       ],
       "text": "上挑斩击。地面潜行、后退并出刀。"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_5_0.png"
+        "silverlighting:textures/diary/technique_1_5_0.jpg"
       ],
       "text": "劈斩 / 缠刃劈斩"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_7_0.png",
-        "silverlighting:textures/diary/technique_1_7_1.png",
-        "silverlighting:textures/diary/technique_1_7_2.png",
-        "silverlighting:textures/diary/technique_1_7_3.png"
+        "silverlighting:textures/diary/technique_1_7_0.jpg",
+        "silverlighting:textures/diary/technique_1_7_1.jpg",
+        "silverlighting:textures/diary/technique_1_7_2.jpg",
+        "silverlighting:textures/diary/technique_1_7_3.jpg"
       ],
       "text": "上挑后按住使用键，跟随目标起跳。"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_9_0.png",
-        "silverlighting:textures/diary/technique_1_9_1.png",
-        "silverlighting:textures/diary/technique_1_9_2.png",
-        "silverlighting:textures/diary/technique_1_9_3.png",
-        "silverlighting:textures/diary/technique_1_9_4.png"
+        "silverlighting:textures/diary/technique_1_9_0.jpg",
+        "silverlighting:textures/diary/technique_1_9_1.jpg",
+        "silverlighting:textures/diary/technique_1_9_2.jpg",
+        "silverlighting:textures/diary/technique_1_9_3.jpg",
+        "silverlighting:textures/diary/technique_1_9_4.jpg"
       ],
       "text": "空中连续三击。第二击后停顿则接另一式。"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_11_0.png",
-        "silverlighting:textures/diary/technique_1_11_1.png",
-        "silverlighting:textures/diary/technique_1_11_2.png"
+        "silverlighting:textures/diary/technique_1_11_0.jpg",
+        "silverlighting:textures/diary/technique_1_11_1.jpg",
+        "silverlighting:textures/diary/technique_1_11_2.jpg"
       ],
       "text": "在进行挥刀的斩击后停止操作，直到收刀动作完成。"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_13_0.png",
-        "silverlighting:textures/diary/technique_1_13_1.png",
-        "silverlighting:textures/diary/technique_1_13_2.png"
+        "silverlighting:textures/diary/technique_1_13_0.jpg",
+        "silverlighting:textures/diary/technique_1_13_1.jpg",
+        "silverlighting:textures/diary/technique_1_13_2.jpg"
       ],
       "text": "空坠斩。空中潜行、后退并按使用键。"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_1_17_0.png",
-        "silverlighting:textures/diary/technique_1_17_1.png",
-        "silverlighting:textures/diary/technique_1_17_2.png",
-        "silverlighting:textures/diary/technique_1_17_3.png"
+        "silverlighting:textures/diary/technique_1_17_0.jpg",
+        "silverlighting:textures/diary/technique_1_17_1.jpg",
+        "silverlighting:textures/diary/technique_1_17_2.jpg",
+        "silverlighting:textures/diary/technique_1_17_3.jpg"
       ],
       "text": "精准格挡。手持附有荆棘的完好刀，站稳并面向来袭方向，在受击前一瞬潜行。"
     }

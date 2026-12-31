@@ -7,22 +7,22 @@
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_3_3_0.png",
-        "silverlighting:textures/diary/technique_3_3_1.png",
-        "silverlighting:textures/diary/technique_3_3_2.png",
-        "silverlighting:textures/diary/technique_3_3_3.png",
-        "silverlighting:textures/diary/technique_3_3_4.png",
-        "silverlighting:textures/diary/technique_3_3_5.png",
-        "silverlighting:textures/diary/technique_3_3_6.png",
-        "silverlighting:textures/diary/technique_3_3_5.png"
+        "silverlighting:textures/diary/technique_3_3_0.jpg",
+        "silverlighting:textures/diary/technique_3_3_1.jpg",
+        "silverlighting:textures/diary/technique_3_3_2.jpg",
+        "silverlighting:textures/diary/technique_3_3_3.jpg",
+        "silverlighting:textures/diary/technique_3_3_4.jpg",
+        "silverlighting:textures/diary/technique_3_3_5.jpg",
+        "silverlighting:textures/diary/technique_3_3_6.jpg",
+        "silverlighting:textures/diary/technique_3_3_5.jpg"
       ],
       "text": "势连斩 / 戮尽斩"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_3_5_0.png",
-        "silverlighting:textures/diary/technique_3_5_1.png"
+        "silverlighting:textures/diary/technique_3_5_0.jpg",
+        "silverlighting:textures/diary/technique_3_5_1.jpg"
       ],
       "text": "破杀斩"
     }

@@ -12,31 +12,31 @@
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_2_3_0.png",
-        "silverlighting:textures/diary/technique_2_3_1.png",
-        "silverlighting:textures/diary/technique_2_3_2.png"
+        "silverlighting:textures/diary/technique_2_3_0.jpg",
+        "silverlighting:textures/diary/technique_2_3_1.jpg",
+        "silverlighting:textures/diary/technique_2_3_2.jpg"
       ],
       "text": "The first two motions lead with the sheath."
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_2_3_0.png",
-        "silverlighting:textures/diary/technique_2_3_1.png",
-        "silverlighting:textures/diary/technique_2_3_2.png",
-        "silverlighting:textures/diary/technique_2_5_3.png",
-        "silverlighting:textures/diary/technique_2_5_4.png",
-        "silverlighting:textures/diary/technique_2_5_5.png"
+        "silverlighting:textures/diary/technique_2_3_0.jpg",
+        "silverlighting:textures/diary/technique_2_3_1.jpg",
+        "silverlighting:textures/diary/technique_2_3_2.jpg",
+        "silverlighting:textures/diary/technique_2_5_3.jpg",
+        "silverlighting:textures/diary/technique_2_5_4.jpg",
+        "silverlighting:textures/diary/technique_2_5_5.jpg"
       ],
       "text": "Sixfold Slash"
     },
     {
       "type": "patchouli:image",
       "images": [
-        "silverlighting:textures/diary/technique_2_7_0.png",
-        "silverlighting:textures/diary/technique_2_7_1.png",
-        "silverlighting:textures/diary/technique_2_7_2.png",
-        "silverlighting:textures/diary/technique_2_7_3.png"
+        "silverlighting:textures/diary/technique_2_7_0.jpg",
+        "silverlighting:textures/diary/technique_2_7_1.jpg",
+        "silverlighting:textures/diary/technique_2_7_2.jpg",
+        "silverlighting:textures/diary/technique_2_7_3.jpg"
       ],
       "text": "Rapid Slash · Sneak, move forward and attack. Hold for Rising Star."
     }
