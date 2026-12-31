@@ -18,10 +18,12 @@ import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.resources.language.I18n;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 import net.minecraft.world.phys.AABB;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.client.event.ModelEvent;
+import net.minecraftforge.client.event.RegisterClientReloadListenersEvent;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.TickEvent;
@@ -30,14 +32,18 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import org.lwjgl.glfw.GLFW;
 
+import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.WeakHashMap;
+import java.util.regex.Pattern;
 
 @Mod.EventBusSubscriber(modid = SilverLighting.ID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
 public final class ClientEvents {
     private static final KeyMapping BOOST = new KeyMapping("key.silverlighting.specialboost", GLFW.GLFW_KEY_KP_ADD,
             "key.categories.silverlighting");
+    private static final Map<String, String> LEGACY_LINES = new HashMap<>();
+    private static final Pattern VOICE_KEY = Pattern.compile("(silverlighting\\.voice\\.[a-z]+\\.)(.+)(\\.\\d+)");
 
     private ClientEvents() {}
 
@@ -115,18 +121,63 @@ public final class ClientEvents {
         MinecraftForge.EVENT_BUS.addListener(ClientEvents::tooltip);
     }
 
+    // 1.20 reads JSON translations only. Read the enabled 1.12 packs without importing their other keys.
+    @SubscribeEvent
+    public static void voices(RegisterClientReloadListenersEvent event) {
+        event.registerReloadListener((ResourceManagerReloadListener) manager -> {
+            LEGACY_LINES.clear();
+            String locale = Minecraft.getInstance().getLanguageManager().getSelected();
+            var path = SilverLighting.id("lang/" + locale + ".lang");
+            for (var resource : manager.getResourceStack(path)) {
+                try (var reader = resource.openAsReader()) {
+                    for (String line; (line = reader.readLine()) != null;) {
+                        int split = line.indexOf('=');
+                        if (split < 1) continue;
+                        var key = VOICE_KEY.matcher(line.substring(0, split).replace("\uFEFF", "").strip());
+                        if (!key.matches()) continue;
+                        String value = line.substring(split + 1);
+                        if (!value.isBlank()) LEGACY_LINES.put(key.group(1) + bladeId(key.group(2)) + key.group(3), value);
+                    }
+                } catch (IOException e) {
+                    com.mojang.logging.LogUtils.getLogger().warn("Could not read {} in {}", path, resource.sourcePackId(), e);
+                }
+            }
+        });
+    }
+
+    private static String bladeId(String id) {
+        if (id.startsWith("flammpfeil.slashblade.named.")) {
+            String name = id.substring("flammpfeil.slashblade.named.".length()).replace('.', '_');
+            return "slashblade." + name.replace("orotiagito_seald", "orotiagito_sealed").replace("yashatrue", "yasha_true");
+        }
+        if (id.startsWith("wrap.reforged.") && id.endsWith("_katana")) {
+            return "slashblade.rodai_" + id.substring("wrap.reforged.".length(), id.length() - "_katana".length());
+        }
+        return switch (id) {
+            case "flammpfeil.slashblade:slashbladewrapper" -> "silverlighting.sheath";
+            case "flammpfeil.slashblade:slashbladewhite" -> "slashblade.slashblade_white";
+            case "flammpfeil.slashblade:slashbladewood" -> "slashblade.slashblade_wood";
+            case "flammpfeil.slashblade:slashbladebamboolight" -> "slashblade.slashblade_bamboo";
+            case "flammpfeil.slashblade:slashbladesilverbamboolight" -> "slashblade.slashblade_silverbamboo";
+            case "flammpfeil.slashblade:slashblade" -> "slashblade.slashblade";
+            default -> id;
+        };
+    }
+
     static void speak(BladeVoices.Line line) {
         var player = Minecraft.getInstance().player;
         if (player == null) return;
         var data = player.getPersistentData();
         long now = player.level().getGameTime();
         if (data.getLong("silverlighting:next_voice") > now) return;
+        boolean modern = I18n.exists(line.key() + 0);
         int count = 0;
-        while (count < 256 && I18n.exists(line.key() + count)) count++;
-        if (count == 0) return; // An optional language pack supplies the actual lines.
+        while (count < 256 && (modern ? I18n.exists(line.key() + count) : LEGACY_LINES.containsKey(line.key() + count))) count++;
+        if (count == 0) return;
+        String key = line.key() + player.getRandom().nextInt(count);
+        var message = modern ? Component.translatable(key) : Component.literal(LEGACY_LINES.get(key));
         data.putLong("silverlighting:next_voice", now + 300);
-        player.displayClientMessage(line.blade().copy().append(" · ")
-                .append(Component.translatable(line.key() + player.getRandom().nextInt(count))), false);
+        player.displayClientMessage(line.blade().copy().append(" · ").append(message), false);
     }
 
     private static void tooltip(ItemTooltipEvent event) {

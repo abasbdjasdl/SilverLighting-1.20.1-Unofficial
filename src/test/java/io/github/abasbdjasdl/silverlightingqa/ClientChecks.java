@@ -186,7 +186,7 @@ public final class ClientChecks {
             if (!mc.player.getMainHandItem().getDescriptionId().equals("item.silverlighting.puresilver")) return;
         }
         mc.getToasts().clear();
-        mc.gui.getChat().clearMessages(false);
+        if (frame < 195) mc.gui.getChat().clearMessages(false);
         try {
             if (jeiFrame < 12 && ModList.get().isLoaded("jei")) {
                 if (++jeiFrame == 1) {
@@ -281,6 +281,12 @@ public final class ClientChecks {
                 case 215 -> capture(mc, "hope");
                 case 235 -> {
                     capture(mc, "rain");
+                    String expected = System.getProperty("silverlighting.qa.voices");
+                    if (expected != null) {
+                        boolean spoken = mc.player.getPersistentData().contains("silverlighting:next_voice");
+                        if (spoken != Boolean.parseBoolean(expected)) throw new AssertionError("Dialogue state " + spoken);
+                        System.out.println("[SL-CLIENT] dialogue=" + spoken);
+                    }
                     mc.options.hideGui = false;
                     mc.player.setYRot(180);
                     mc.player.setXRot(0);
