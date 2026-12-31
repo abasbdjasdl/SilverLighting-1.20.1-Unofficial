@@ -48,9 +48,12 @@ tasks.withType(JavaCompile).configureEach {
     options.release = 17
 }
 
+tasks.withType(Jar).configureEach {
+    from('LICENSE') { into 'META-INF' }
+}
+
 jar {
     manifest.attributes('MixinConfigs': 'silverlighting.mixins.json', 'Implementation-Version': project.version)
-    from(files('LICENSE', 'LICENSE-SilverLighting-MIT.txt', 'NOTICE.md')) { into 'META-INF' }
     preserveFileTimestamps = false
     reproducibleFileOrder = true
     finalizedBy 'reobfJar'

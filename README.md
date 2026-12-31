@@ -1,6 +1,6 @@
 # 未尽之事
 
-[原作 1.12.2-2.0.3](https://github.com/tantacat/SilverLighting/tree/5516e559442eb2affec6bc2ec80d647b45cc8a37) 的非官方移植，适用于 Minecraft 1.20.1 Forge。模组 ID 为 `silverlighting`。作者及许可见 [NOTICE.md](NOTICE.md)。
+[原作 1.12.2-2.0.3](https://github.com/tantacat/SilverLighting/tree/5516e559442eb2affec6bc2ec80d647b45cc8a37) 的非官方移植，适用于 Minecraft 1.20.1 Forge。模组 ID 为 `silverlighting`。采用 [MIT 许可证](LICENSE)。
 
 ## 依赖
 
